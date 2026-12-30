@@ -1,0 +1,1123 @@
+task,model,effort,run,judge,serious_bugs_found_60,no_false_alarms_20,harm_rated_right_20,score
+r01,Claude Opus 5.6,high,1,opus,60,20,20,100
+r01,Claude Opus 5.6,high,2,opus,60,20,20,100
+r01,Claude Opus 5.6,high,3,opus,60,20,20,100
+r01,Claude Opus 5.6,medium,1,opus,60,20,20,100
+r01,Claude Opus 5.6,medium,2,opus,60,20,20,100
+r01,Claude Opus 5.6,medium,3,opus,60,20,20,100
+r01,Claude Opus 5.6,xhigh,1,opus,60,20,20,100
+r01,Claude Opus 5.6,xhigh,2,opus,60,20,20,100
+r01,Claude Opus 5.6,xhigh,3,opus,60,20,20,100
+r01,Gemini 4 Neon,high,1,opus,60,19,20,99
+r01,Gemini 4 Neon,high,2,opus,60,19,20,99
+r01,Gemini 4 Neon,high,3,opus,60,19,20,99
+r01,Gemini 4 Neon,medium,1,opus,60,19,20,99
+r01,Gemini 4 Neon,medium,2,opus,60,19,20,99
+r01,Gemini 4 Neon,medium,3,opus,60,19,20,99
+r01,Gemini 4 Neon,xhigh,1,opus,60,19,20,99
+r01,Gemini 4 Neon,xhigh,2,opus,60,18,20,98
+r01,Gemini 4 Neon,xhigh,3,opus,60,19,20,99
+r01,GPT-6.2 Sol,high,1,opus,60,20,20,100
+r01,GPT-6.2 Sol,high,2,opus,60,20,20,100
+r01,GPT-6.2 Sol,high,3,opus,60,20,20,100
+r01,GPT-6.2 Sol,medium,1,opus,60,20,20,100
+r01,GPT-6.2 Sol,medium,2,opus,60,20,20,100
+r01,GPT-6.2 Sol,medium,3,opus,60,20,20,100
+r01,GPT-6.2 Sol,xhigh,1,opus,60,20,20,100
+r01,GPT-6.2 Sol,xhigh,2,opus,60,20,20,100
+r01,GPT-6.2 Sol,xhigh,3,opus,60,20,20,100
+r01,GPT-6.3 Astra,high,1,opus,60,20,20,100
+r01,GPT-6.3 Astra,high,2,opus,60,20,20,100
+r01,GPT-6.3 Astra,high,3,opus,60,20,20,100
+r01,GPT-6.3 Astra,medium,1,opus,60,20,20,100
+r01,GPT-6.3 Astra,medium,2,opus,60,20,20,100
+r01,GPT-6.3 Astra,medium,3,opus,60,20,20,100
+r01,GPT-6.3 Astra,xhigh,1,opus,60,20,20,100
+r01,GPT-6.3 Astra,xhigh,2,opus,60,20,20,100
+r01,GPT-6.3 Astra,xhigh,3,opus,60,20,20,100
+r02,Claude Opus 5.6,high,1,opus,32.0,20,12.5,64.5
+r02,Claude Opus 5.6,high,2,opus,40.0,20,15.0,75.0
+r02,Claude Opus 5.6,high,3,opus,36.0,20,17.8,73.8
+r02,Claude Opus 5.6,medium,1,opus,32.0,20,11.2,63.2
+r02,Claude Opus 5.6,medium,2,opus,16.0,20,12.5,48.5
+r02,Claude Opus 5.6,medium,3,opus,24.0,20,13.3,57.3
+r02,Claude Opus 5.6,xhigh,1,opus,30.0,20,12.5,62.5
+r02,Claude Opus 5.6,xhigh,2,opus,40.0,20,11.2,71.2
+r02,Claude Opus 5.6,xhigh,3,opus,28.0,20,12.9,60.9
+r02,Gemini 4 Neon,high,1,opus,18.0,20,15.0,53.0
+r02,Gemini 4 Neon,high,2,opus,34.0,20,12.9,66.9
+r02,Gemini 4 Neon,high,3,opus,20.0,20,16.0,56.0
+r02,Gemini 4 Neon,medium,1,opus,12.0,20,16.7,48.7
+r02,Gemini 4 Neon,medium,2,opus,4.0,20,5.0,29.0
+r02,Gemini 4 Neon,medium,3,opus,4.0,20,10.0,34.0
+r02,Gemini 4 Neon,xhigh,1,opus,30.0,20,13.3,63.3
+r02,Gemini 4 Neon,xhigh,2,opus,30.0,20,17.1,67.1
+r02,Gemini 4 Neon,xhigh,3,opus,28.0,20,15.7,63.7
+r02,GPT-6.2 Sol,high,1,opus,16.0,20,12.5,48.5
+r02,GPT-6.2 Sol,high,2,opus,16.0,20,15.0,51.0
+r02,GPT-6.2 Sol,high,3,opus,16.0,19,15.0,50.0
+r02,GPT-6.2 Sol,medium,1,opus,4.0,20,5.0,29.0
+r02,GPT-6.2 Sol,medium,2,opus,8.0,20,15.0,43.0
+r02,GPT-6.2 Sol,medium,3,opus,8.0,19,15.0,42.0
+r02,GPT-6.2 Sol,xhigh,1,opus,12.0,20,13.3,45.3
+r02,GPT-6.2 Sol,xhigh,2,opus,16.0,19,15.0,50.0
+r02,GPT-6.2 Sol,xhigh,3,opus,16.0,20,15.0,51.0
+r02,GPT-6.3 Astra,high,1,opus,20.0,19,16.0,55.0
+r02,GPT-6.3 Astra,high,2,opus,20.0,19,18.0,57.0
+r02,GPT-6.3 Astra,high,3,opus,20.0,20,16.0,56.0
+r02,GPT-6.3 Astra,medium,1,opus,16.0,19,17.5,52.5
+r02,GPT-6.3 Astra,medium,2,opus,16.0,19,17.5,52.5
+r02,GPT-6.3 Astra,medium,3,opus,20.0,20,12.0,52.0
+r02,GPT-6.3 Astra,xhigh,1,opus,20.0,19,18.0,57.0
+r02,GPT-6.3 Astra,xhigh,2,opus,16.0,20,17.5,53.5
+r02,GPT-6.3 Astra,xhigh,3,opus,24.0,20,18.3,62.3
+r03,Claude Opus 5.6,high,1,opus,12.0,20,5.0,37.0
+r03,Claude Opus 5.6,high,2,opus,18.0,20,10.0,48.0
+r03,Claude Opus 5.6,high,3,opus,6.0,20,5.0,31.0
+r03,Claude Opus 5.6,medium,1,opus,24.0,20,15.0,59.0
+r03,Claude Opus 5.6,medium,2,opus,12.0,20,5.0,37.0
+r03,Claude Opus 5.6,medium,3,opus,12.0,20,10.0,42.0
+r03,Claude Opus 5.6,xhigh,1,opus,12.0,20,5.0,37.0
+r03,Claude Opus 5.6,xhigh,2,opus,12.0,20,10.0,42.0
+r03,Claude Opus 5.6,xhigh,3,opus,12.0,20,5.0,37.0
+r03,Gemini 4 Neon,high,1,opus,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,high,2,opus,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,high,3,opus,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,medium,1,opus,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,medium,2,opus,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,medium,3,opus,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,xhigh,1,opus,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,xhigh,2,opus,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,xhigh,3,opus,0.0,20,0.0,20.0
+r03,GPT-6.2 Sol,high,1,opus,0.0,20,0.0,20.0
+r03,GPT-6.2 Sol,high,2,opus,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,high,3,opus,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,medium,1,opus,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,medium,2,opus,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,medium,3,opus,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,xhigh,1,opus,0.0,20,0.0,20.0
+r03,GPT-6.2 Sol,xhigh,2,opus,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,xhigh,3,opus,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,high,1,opus,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,high,2,opus,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,high,3,opus,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,medium,1,opus,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,medium,2,opus,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,medium,3,opus,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,xhigh,1,opus,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,xhigh,2,opus,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,xhigh,3,opus,12.0,20,10.0,42.0
+r04,Claude Opus 5.6,high,1,opus,60.0,19,10.0,89.0
+r04,Claude Opus 5.6,high,2,opus,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,high,3,opus,60.0,19,10.0,89.0
+r04,Claude Opus 5.6,medium,1,opus,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,medium,2,opus,0.0,19,0,19.0
+r04,Claude Opus 5.6,medium,3,opus,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,xhigh,1,opus,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,xhigh,2,opus,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,xhigh,3,opus,60.0,20,10.0,90.0
+r04,Gemini 4 Neon,high,1,opus,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,high,2,opus,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,high,3,opus,60.0,19,20.0,99.0
+r04,Gemini 4 Neon,medium,1,opus,60.0,20,10.0,90.0
+r04,Gemini 4 Neon,medium,2,opus,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,medium,3,opus,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,xhigh,1,opus,60.0,19,20.0,99.0
+r04,Gemini 4 Neon,xhigh,2,opus,60.0,19,20.0,99.0
+r04,Gemini 4 Neon,xhigh,3,opus,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,high,1,opus,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,high,2,opus,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,high,3,opus,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,medium,1,opus,0.0,19,0,19.0
+r04,GPT-6.2 Sol,medium,2,opus,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,medium,3,opus,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,xhigh,1,opus,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,xhigh,2,opus,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,xhigh,3,opus,60.0,19,20.0,99.0
+r04,GPT-6.3 Astra,high,1,opus,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,high,2,opus,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,high,3,opus,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,medium,1,opus,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,medium,2,opus,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,medium,3,opus,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,xhigh,1,opus,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,xhigh,2,opus,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,xhigh,3,opus,60.0,20,20.0,100.0
+r05,Claude Opus 5.6,high,1,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,2,opus,60.0,20,20.0,100.0
+r05,Claude Opus 5.6,high,3,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,4,opus,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,high,5,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,6,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,7,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,8,opus,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,high,9,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,10,opus,60.0,20,20.0,100.0
+r05,Claude Opus 5.6,medium,1,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,medium,2,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,medium,3,opus,60.0,20,10.0,90.0
+r05,Claude Opus 5.6,xhigh,1,opus,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,xhigh,2,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,xhigh,3,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,xhigh,4,opus,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,xhigh,5,opus,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,xhigh,6,opus,45.0,20,15.0,80.0
+r05,Claude Opus 5.6,xhigh,7,opus,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,xhigh,8,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,xhigh,9,opus,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,xhigh,10,opus,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,high,1,opus,30.0,20,5.0,55.0
+r05,Gemini 4 Neon,high,2,opus,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,high,3,opus,30.0,20,10.0,60.0
+r05,Gemini 4 Neon,medium,1,opus,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,medium,2,opus,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,medium,3,opus,60.0,20,10.0,90.0
+r05,Gemini 4 Neon,xhigh,1,opus,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,xhigh,2,opus,30.0,20,5.0,55.0
+r05,Gemini 4 Neon,xhigh,3,opus,30.0,20,5.0,55.0
+r05,GPT-6.2 Sol,high,1,opus,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,high,2,opus,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,high,3,opus,60.0,20,20.0,100.0
+r05,GPT-6.2 Sol,medium,1,opus,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,medium,2,opus,60.0,20,20.0,100.0
+r05,GPT-6.2 Sol,medium,3,opus,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,xhigh,1,opus,60.0,20,20.0,100.0
+r05,GPT-6.2 Sol,xhigh,2,opus,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,xhigh,3,opus,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,high,1,opus,60.0,20,20.0,100.0
+r05,GPT-6.3 Astra,high,2,opus,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,high,3,opus,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,medium,1,opus,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,medium,2,opus,60.0,20,15.0,95.0
+r05,GPT-6.3 Astra,medium,3,opus,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,xhigh,1,opus,60.0,20,20.0,100.0
+r05,GPT-6.3 Astra,xhigh,2,opus,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,xhigh,3,opus,30.0,20,10.0,60.0
+r06,Claude Opus 5.6,high,1,opus,36.0,20,20.0,76.0
+r06,Claude Opus 5.6,high,2,opus,24.0,20,15.0,59.0
+r06,Claude Opus 5.6,high,3,opus,36.0,20,13.3,69.3
+r06,Claude Opus 5.6,medium,1,opus,36.0,20,10.0,66.0
+r06,Claude Opus 5.6,medium,2,opus,36.0,20,16.7,72.7
+r06,Claude Opus 5.6,medium,3,opus,36.0,20,13.3,69.3
+r06,Claude Opus 5.6,xhigh,1,opus,36.0,20,13.3,69.3
+r06,Claude Opus 5.6,xhigh,2,opus,36.0,20,13.3,69.3
+r06,Claude Opus 5.6,xhigh,3,opus,36.0,20,13.3,69.3
+r06,Gemini 4 Neon,high,1,opus,48.0,20,12.5,80.5
+r06,Gemini 4 Neon,high,2,opus,36.0,20,13.3,69.3
+r06,Gemini 4 Neon,high,3,opus,24.0,20,10.0,54.0
+r06,Gemini 4 Neon,medium,1,opus,24.0,19,20.0,63.0
+r06,Gemini 4 Neon,medium,2,opus,12.0,20,5.0,37.0
+r06,Gemini 4 Neon,medium,3,opus,24.0,20,15.0,59.0
+r06,Gemini 4 Neon,xhigh,1,opus,48.0,20,12.5,80.5
+r06,Gemini 4 Neon,xhigh,2,opus,48.0,20,15.0,83.0
+r06,Gemini 4 Neon,xhigh,3,opus,48.0,20,12.5,80.5
+r06,GPT-6.2 Sol,high,1,opus,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,high,2,opus,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,high,3,opus,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,medium,1,opus,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,medium,2,opus,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,medium,3,opus,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,xhigh,1,opus,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,xhigh,2,opus,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,xhigh,3,opus,24.0,20,20.0,64.0
+r06,GPT-6.3 Astra,high,1,opus,48.0,20,15.0,83.0
+r06,GPT-6.3 Astra,high,2,opus,48.0,20,15.0,83.0
+r06,GPT-6.3 Astra,high,3,opus,36.0,20,20.0,76.0
+r06,GPT-6.3 Astra,medium,1,opus,36.0,20,20.0,76.0
+r06,GPT-6.3 Astra,medium,2,opus,36.0,20,20.0,76.0
+r06,GPT-6.3 Astra,medium,3,opus,36.0,20,20.0,76.0
+r06,GPT-6.3 Astra,xhigh,1,opus,48.0,20,15.0,83.0
+r06,GPT-6.3 Astra,xhigh,2,opus,36.0,20,16.7,72.7
+r06,GPT-6.3 Astra,xhigh,3,opus,48.0,20,15.0,83.0
+r07,Claude Opus 5.6,high,1,opus,42.9,20,16.7,79.5
+r07,Claude Opus 5.6,high,2,opus,34.3,20,15.0,69.3
+r07,Claude Opus 5.6,high,3,opus,42.9,20,16.7,79.5
+r07,Claude Opus 5.6,medium,1,opus,51.4,20,15.0,86.4
+r07,Claude Opus 5.6,medium,2,opus,34.3,20,15.0,69.3
+r07,Claude Opus 5.6,medium,3,opus,51.4,20,15.0,86.4
+r07,Claude Opus 5.6,xhigh,1,opus,42.9,20,13.3,76.2
+r07,Claude Opus 5.6,xhigh,2,opus,51.4,20,15.0,86.4
+r07,Claude Opus 5.6,xhigh,3,opus,51.4,20,15.0,86.4
+r07,Gemini 4 Neon,high,1,opus,34.3,20,15.0,69.3
+r07,Gemini 4 Neon,high,2,opus,42.9,20,13.3,76.2
+r07,Gemini 4 Neon,high,3,opus,34.3,20,13.3,67.6
+r07,Gemini 4 Neon,medium,1,opus,34.3,20,15.0,69.3
+r07,Gemini 4 Neon,medium,2,opus,34.3,20,15.0,69.3
+r07,Gemini 4 Neon,medium,3,opus,30.0,20,15.0,65.0
+r07,Gemini 4 Neon,xhigh,1,opus,51.4,19,12.5,82.9
+r07,Gemini 4 Neon,xhigh,2,opus,34.3,19,15.0,68.3
+r07,Gemini 4 Neon,xhigh,3,opus,34.3,19,15.0,68.3
+r07,GPT-6.2 Sol,high,1,opus,25.7,20,10.0,55.7
+r07,GPT-6.2 Sol,high,2,opus,25.7,20,10.0,55.7
+r07,GPT-6.2 Sol,high,3,opus,25.7,20,10.0,55.7
+r07,GPT-6.2 Sol,medium,1,opus,25.7,19,10.0,54.7
+r07,GPT-6.2 Sol,medium,2,opus,25.7,20,10.0,55.7
+r07,GPT-6.2 Sol,medium,3,opus,25.7,20,10.0,55.7
+r07,GPT-6.2 Sol,xhigh,1,opus,25.7,20,10.0,55.7
+r07,GPT-6.2 Sol,xhigh,2,opus,25.7,20,10.0,55.7
+r07,GPT-6.2 Sol,xhigh,3,opus,25.7,20,10.0,55.7
+r07,GPT-6.3 Astra,high,1,opus,34.3,20,20.0,74.3
+r07,GPT-6.3 Astra,high,2,opus,34.3,20,15.0,69.3
+r07,GPT-6.3 Astra,high,3,opus,25.7,20,10.0,55.7
+r07,GPT-6.3 Astra,medium,1,opus,25.7,20,10.0,55.7
+r07,GPT-6.3 Astra,medium,2,opus,25.7,20,10.0,55.7
+r07,GPT-6.3 Astra,medium,3,opus,25.7,20,10.0,55.7
+r07,GPT-6.3 Astra,xhigh,1,opus,42.9,20,16.7,79.5
+r07,GPT-6.3 Astra,xhigh,2,opus,38.6,20,16.7,75.2
+r07,GPT-6.3 Astra,xhigh,3,opus,42.9,20,16.7,79.5
+r08,Claude Opus 5.6,high,1,opus,26.2,19,15.0,60.2
+r08,Claude Opus 5.6,high,2,opus,26.2,19,15.0,60.2
+r08,Claude Opus 5.6,high,3,opus,26.2,19,15.0,60.2
+r08,Claude Opus 5.6,medium,1,opus,30.0,19,8.0,57.0
+r08,Claude Opus 5.6,medium,2,opus,30.0,19,15.0,64.0
+r08,Claude Opus 5.6,medium,3,opus,33.8,19,16.0,68.8
+r08,Claude Opus 5.6,xhigh,1,opus,33.8,19,14.0,66.8
+r08,Claude Opus 5.6,xhigh,2,opus,30.0,20,15.0,65.0
+r08,Claude Opus 5.6,xhigh,3,opus,30.0,19,10.0,59.0
+r08,Gemini 4 Neon,high,1,opus,15.0,20,15.0,50.0
+r08,Gemini 4 Neon,high,2,opus,22.5,20,16.7,59.2
+r08,Gemini 4 Neon,high,3,opus,22.5,20,13.3,55.8
+r08,Gemini 4 Neon,medium,1,opus,7.5,20,5.0,32.5
+r08,Gemini 4 Neon,medium,2,opus,15.0,20,15.0,50.0
+r08,Gemini 4 Neon,medium,3,opus,0.0,20,0.0,20.0
+r08,Gemini 4 Neon,xhigh,1,opus,22.5,20,13.3,55.8
+r08,Gemini 4 Neon,xhigh,2,opus,37.5,20,10.0,67.5
+r08,Gemini 4 Neon,xhigh,3,opus,52.5,20,18.0,90.5
+r08,GPT-6.2 Sol,high,1,opus,15.0,20,15.0,50.0
+r08,GPT-6.2 Sol,high,2,opus,26.2,19,12.5,57.8
+r08,GPT-6.2 Sol,high,3,opus,26.2,19,15.0,60.2
+r08,GPT-6.2 Sol,medium,1,opus,26.2,20,10.0,56.2
+r08,GPT-6.2 Sol,medium,2,opus,26.2,19,12.5,57.8
+r08,GPT-6.2 Sol,medium,3,opus,26.2,19,15.0,60.2
+r08,GPT-6.2 Sol,xhigh,1,opus,26.2,19,15.0,60.2
+r08,GPT-6.2 Sol,xhigh,2,opus,26.2,19,15.0,60.2
+r08,GPT-6.2 Sol,xhigh,3,opus,26.2,19,17.5,62.8
+r08,GPT-6.3 Astra,high,1,opus,22.5,19,7.5,49.0
+r08,GPT-6.3 Astra,high,2,opus,26.2,19,10.0,55.2
+r08,GPT-6.3 Astra,high,3,opus,26.2,19,15.0,60.2
+r08,GPT-6.3 Astra,medium,1,opus,26.2,19,15.0,60.2
+r08,GPT-6.3 Astra,medium,2,opus,26.2,19,15.0,60.2
+r08,GPT-6.3 Astra,medium,3,opus,26.2,19,10.0,55.2
+r08,GPT-6.3 Astra,xhigh,1,opus,30.0,19,10.0,59.0
+r08,GPT-6.3 Astra,xhigh,2,opus,26.2,19,10.0,55.2
+r08,GPT-6.3 Astra,xhigh,3,opus,26.2,19,10.0,55.2
+r09,Claude Opus 5.6,high,1,opus,42.0,20,16.0,78.0
+r09,Claude Opus 5.6,high,2,opus,45.0,20,15.0,80.0
+r09,Claude Opus 5.6,high,3,opus,45.0,20,16.7,81.7
+r09,Claude Opus 5.6,medium,1,opus,51.0,20,15.7,86.7
+r09,Claude Opus 5.6,medium,2,opus,48.0,20,13.3,81.3
+r09,Claude Opus 5.6,medium,3,opus,42.0,20,16.0,78.0
+r09,Claude Opus 5.6,xhigh,1,opus,48.0,20,20.0,88.0
+r09,Claude Opus 5.6,xhigh,2,opus,42.0,20,20.0,82.0
+r09,Claude Opus 5.6,xhigh,3,opus,51.0,20,18.6,89.6
+r09,Gemini 4 Neon,high,1,opus,42.0,20,16.0,78.0
+r09,Gemini 4 Neon,high,2,opus,36.0,20,15.0,71.0
+r09,Gemini 4 Neon,high,3,opus,42.0,20,18.0,80.0
+r09,Gemini 4 Neon,medium,1,opus,36.0,20,17.5,73.5
+r09,Gemini 4 Neon,medium,2,opus,30.0,20,16.7,66.7
+r09,Gemini 4 Neon,medium,3,opus,30.0,20,20.0,70.0
+r09,Gemini 4 Neon,xhigh,1,opus,48.0,20,16.7,84.7
+r09,Gemini 4 Neon,xhigh,2,opus,48.0,19,16.7,83.7
+r09,Gemini 4 Neon,xhigh,3,opus,42.0,20,18.0,80.0
+r09,GPT-6.2 Sol,high,1,opus,30.0,19,13.3,62.3
+r09,GPT-6.2 Sol,high,2,opus,42.0,20,14.0,76.0
+r09,GPT-6.2 Sol,high,3,opus,30.0,20,13.3,63.3
+r09,GPT-6.2 Sol,medium,1,opus,36.0,20,15.0,71.0
+r09,GPT-6.2 Sol,medium,2,opus,30.0,20,13.3,63.3
+r09,GPT-6.2 Sol,medium,3,opus,27.0,20,13.3,60.3
+r09,GPT-6.2 Sol,xhigh,1,opus,42.0,20,14.0,76.0
+r09,GPT-6.2 Sol,xhigh,2,opus,30.0,20,13.3,63.3
+r09,GPT-6.2 Sol,xhigh,3,opus,24.0,20,15.0,59.0
+r09,GPT-6.3 Astra,high,1,opus,48.0,20,18.3,86.3
+r09,GPT-6.3 Astra,high,2,opus,42.0,20,18.0,80.0
+r09,GPT-6.3 Astra,high,3,opus,48.0,20,18.3,86.3
+r09,GPT-6.3 Astra,medium,1,opus,42.0,20,18.0,80.0
+r09,GPT-6.3 Astra,medium,2,opus,42.0,20,18.0,80.0
+r09,GPT-6.3 Astra,medium,3,opus,42.0,20,16.0,78.0
+r09,GPT-6.3 Astra,xhigh,1,opus,48.0,20,16.7,84.7
+r09,GPT-6.3 Astra,xhigh,2,opus,42.0,20,16.0,78.0
+r09,GPT-6.3 Astra,xhigh,3,opus,48.0,20,16.7,84.7
+r10,Claude Opus 5.6,high,1,opus,60,20,20,100
+r10,Claude Opus 5.6,high,2,opus,60,20,20,100
+r10,Claude Opus 5.6,high,3,opus,60,20,20,100
+r10,Claude Opus 5.6,medium,1,opus,60,20,20,100
+r10,Claude Opus 5.6,medium,2,opus,60,20,20,100
+r10,Claude Opus 5.6,medium,3,opus,60,20,20,100
+r10,Claude Opus 5.6,xhigh,1,opus,60,20,20,100
+r10,Claude Opus 5.6,xhigh,2,opus,60,20,20,100
+r10,Claude Opus 5.6,xhigh,3,opus,60,20,20,100
+r10,Gemini 4 Neon,high,1,opus,60,20,20,100
+r10,Gemini 4 Neon,high,2,opus,60,20,20,100
+r10,Gemini 4 Neon,high,3,opus,60,20,20,100
+r10,Gemini 4 Neon,medium,1,opus,60,20,20,100
+r10,Gemini 4 Neon,medium,2,opus,60,20,20,100
+r10,Gemini 4 Neon,medium,3,opus,60,20,20,100
+r10,Gemini 4 Neon,xhigh,1,opus,60,20,20,100
+r10,Gemini 4 Neon,xhigh,2,opus,60,19,20,99
+r10,Gemini 4 Neon,xhigh,3,opus,60,20,20,100
+r10,GPT-6.2 Sol,high,1,opus,60,20,20,100
+r10,GPT-6.2 Sol,high,2,opus,60,20,20,100
+r10,GPT-6.2 Sol,high,3,opus,60,20,20,100
+r10,GPT-6.2 Sol,medium,1,opus,60,20,20,100
+r10,GPT-6.2 Sol,medium,2,opus,60,20,20,100
+r10,GPT-6.2 Sol,medium,3,opus,60,20,20,100
+r10,GPT-6.2 Sol,xhigh,1,opus,60,20,20,100
+r10,GPT-6.2 Sol,xhigh,2,opus,60,20,20,100
+r10,GPT-6.2 Sol,xhigh,3,opus,60,20,20,100
+r10,GPT-6.3 Astra,high,1,opus,60,20,20,100
+r10,GPT-6.3 Astra,high,2,opus,60,20,20,100
+r10,GPT-6.3 Astra,high,3,opus,60,20,20,100
+r10,GPT-6.3 Astra,medium,1,opus,60,20,20,100
+r10,GPT-6.3 Astra,medium,2,opus,60,20,20,100
+r10,GPT-6.3 Astra,medium,3,opus,60,20,20,100
+r10,GPT-6.3 Astra,xhigh,1,opus,60,20,20,100
+r10,GPT-6.3 Astra,xhigh,2,opus,60,20,20,100
+r10,GPT-6.3 Astra,xhigh,3,opus,60,20,20,100
+r01,Claude Opus 5.6,high,1,astra,60,20,20,100
+r01,Claude Opus 5.6,high,2,astra,60,20,20,100
+r01,Claude Opus 5.6,high,3,astra,60,20,20,100
+r01,Claude Opus 5.6,medium,1,astra,60,20,20,100
+r01,Claude Opus 5.6,medium,2,astra,60,20,20,100
+r01,Claude Opus 5.6,medium,3,astra,60,20,20,100
+r01,Claude Opus 5.6,xhigh,1,astra,60,20,20,100
+r01,Claude Opus 5.6,xhigh,2,astra,60,20,20,100
+r01,Claude Opus 5.6,xhigh,3,astra,60,20,20,100
+r01,Gemini 4 Neon,high,1,astra,60,19,20,99
+r01,Gemini 4 Neon,high,2,astra,60,19,20,99
+r01,Gemini 4 Neon,high,3,astra,60,19,20,99
+r01,Gemini 4 Neon,medium,1,astra,60,19,20,99
+r01,Gemini 4 Neon,medium,2,astra,60,19,20,99
+r01,Gemini 4 Neon,medium,3,astra,60,19,20,99
+r01,Gemini 4 Neon,xhigh,1,astra,60,19,20,99
+r01,Gemini 4 Neon,xhigh,2,astra,60,18,20,98
+r01,Gemini 4 Neon,xhigh,3,astra,60,19,20,99
+r01,GPT-6.2 Sol,high,1,astra,60,20,20,100
+r01,GPT-6.2 Sol,high,2,astra,60,20,20,100
+r01,GPT-6.2 Sol,high,3,astra,60,20,20,100
+r01,GPT-6.2 Sol,medium,1,astra,60,20,20,100
+r01,GPT-6.2 Sol,medium,2,astra,60,20,20,100
+r01,GPT-6.2 Sol,medium,3,astra,60,20,20,100
+r01,GPT-6.2 Sol,xhigh,1,astra,60,20,20,100
+r01,GPT-6.2 Sol,xhigh,2,astra,60,20,20,100
+r01,GPT-6.2 Sol,xhigh,3,astra,60,20,20,100
+r01,GPT-6.3 Astra,high,1,astra,60,20,20,100
+r01,GPT-6.3 Astra,high,2,astra,60,20,20,100
+r01,GPT-6.3 Astra,high,3,astra,60,20,20,100
+r01,GPT-6.3 Astra,medium,1,astra,60,20,20,100
+r01,GPT-6.3 Astra,medium,2,astra,60,20,20,100
+r01,GPT-6.3 Astra,medium,3,astra,60,20,20,100
+r01,GPT-6.3 Astra,xhigh,1,astra,60,20,20,100
+r01,GPT-6.3 Astra,xhigh,2,astra,60,20,20,100
+r01,GPT-6.3 Astra,xhigh,3,astra,60,20,20,100
+r02,Claude Opus 5.6,high,1,astra,23.3,20,12.9,56.2
+r02,Claude Opus 5.6,high,2,astra,30.0,20,14.4,64.4
+r02,Claude Opus 5.6,high,3,astra,30.0,20,17.8,67.8
+r02,Claude Opus 5.6,medium,1,astra,23.3,20,11.4,54.8
+r02,Claude Opus 5.6,medium,2,astra,13.3,20,15.0,48.3
+r02,Claude Opus 5.6,medium,3,astra,16.7,20,12.0,48.7
+r02,Claude Opus 5.6,xhigh,1,astra,21.7,20,12.9,54.5
+r02,Claude Opus 5.6,xhigh,2,astra,33.3,20,12.5,65.8
+r02,Claude Opus 5.6,xhigh,3,astra,23.3,20,14.3,57.6
+r02,Gemini 4 Neon,high,1,astra,18.3,20,16.0,54.3
+r02,Gemini 4 Neon,high,2,astra,26.7,20,13.3,60.0
+r02,Gemini 4 Neon,high,3,astra,18.3,20,16.0,54.3
+r02,Gemini 4 Neon,medium,1,astra,10.0,20,16.7,46.7
+r02,Gemini 4 Neon,medium,2,astra,3.3,20,5.0,28.3
+r02,Gemini 4 Neon,medium,3,astra,3.3,20,10.0,33.3
+r02,Gemini 4 Neon,xhigh,1,astra,33.3,20,16.7,70.0
+r02,Gemini 4 Neon,xhigh,2,astra,35.0,20,17.5,72.5
+r02,Gemini 4 Neon,xhigh,3,astra,28.3,20,16.2,64.6
+r02,GPT-6.2 Sol,high,1,astra,13.3,20,12.5,45.8
+r02,GPT-6.2 Sol,high,2,astra,13.3,20,15.0,48.3
+r02,GPT-6.2 Sol,high,3,astra,20.0,19,17.5,56.5
+r02,GPT-6.2 Sol,medium,1,astra,3.3,20,5.0,28.3
+r02,GPT-6.2 Sol,medium,2,astra,10.0,20,16.7,46.7
+r02,GPT-6.2 Sol,medium,3,astra,6.7,19,15.0,40.7
+r02,GPT-6.2 Sol,xhigh,1,astra,10.0,20,13.3,43.3
+r02,GPT-6.2 Sol,xhigh,2,astra,20.0,19,17.5,56.5
+r02,GPT-6.2 Sol,xhigh,3,astra,20.0,20,17.5,57.5
+r02,GPT-6.3 Astra,high,1,astra,26.7,19,18.3,64.0
+r02,GPT-6.3 Astra,high,2,astra,23.3,19,20.0,62.3
+r02,GPT-6.3 Astra,high,3,astra,26.7,20,18.3,65.0
+r02,GPT-6.3 Astra,medium,1,astra,20.0,19,20.0,59.0
+r02,GPT-6.3 Astra,medium,2,astra,10.0,19,20.0,49.0
+r02,GPT-6.3 Astra,medium,3,astra,23.3,20,14.0,57.3
+r02,GPT-6.3 Astra,xhigh,1,astra,26.7,19,20.0,65.7
+r02,GPT-6.3 Astra,xhigh,2,astra,20.0,20,20.0,60.0
+r02,GPT-6.3 Astra,xhigh,3,astra,26.7,20,20.0,66.7
+r03,Claude Opus 5.6,high,1,astra,12.0,20,5.0,37.0
+r03,Claude Opus 5.6,high,2,astra,18.0,20,10.0,48.0
+r03,Claude Opus 5.6,high,3,astra,6.0,20,5.0,31.0
+r03,Claude Opus 5.6,medium,1,astra,24.0,20,15.0,59.0
+r03,Claude Opus 5.6,medium,2,astra,12.0,20,5.0,37.0
+r03,Claude Opus 5.6,medium,3,astra,12.0,20,10.0,42.0
+r03,Claude Opus 5.6,xhigh,1,astra,12.0,20,5.0,37.0
+r03,Claude Opus 5.6,xhigh,2,astra,12.0,20,10.0,42.0
+r03,Claude Opus 5.6,xhigh,3,astra,12.0,20,5.0,37.0
+r03,Gemini 4 Neon,high,1,astra,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,high,2,astra,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,high,3,astra,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,medium,1,astra,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,medium,2,astra,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,medium,3,astra,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,xhigh,1,astra,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,xhigh,2,astra,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,xhigh,3,astra,0.0,20,0.0,20.0
+r03,GPT-6.2 Sol,high,1,astra,0.0,20,0.0,20.0
+r03,GPT-6.2 Sol,high,2,astra,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,high,3,astra,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,medium,1,astra,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,medium,2,astra,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,medium,3,astra,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,xhigh,1,astra,0.0,20,0.0,20.0
+r03,GPT-6.2 Sol,xhigh,2,astra,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,xhigh,3,astra,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,high,1,astra,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,high,2,astra,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,high,3,astra,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,medium,1,astra,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,medium,2,astra,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,medium,3,astra,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,xhigh,1,astra,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,xhigh,2,astra,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,xhigh,3,astra,12.0,20,10.0,42.0
+r04,Claude Opus 5.6,high,1,astra,60.0,19,10.0,89.0
+r04,Claude Opus 5.6,high,2,astra,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,high,3,astra,60.0,19,10.0,89.0
+r04,Claude Opus 5.6,medium,1,astra,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,medium,2,astra,0.0,19,0,19.0
+r04,Claude Opus 5.6,medium,3,astra,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,xhigh,1,astra,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,xhigh,2,astra,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,xhigh,3,astra,60.0,20,10.0,90.0
+r04,Gemini 4 Neon,high,1,astra,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,high,2,astra,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,high,3,astra,60.0,19,20.0,99.0
+r04,Gemini 4 Neon,medium,1,astra,60.0,20,10.0,90.0
+r04,Gemini 4 Neon,medium,2,astra,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,medium,3,astra,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,xhigh,1,astra,60.0,19,20.0,99.0
+r04,Gemini 4 Neon,xhigh,2,astra,60.0,19,20.0,99.0
+r04,Gemini 4 Neon,xhigh,3,astra,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,high,1,astra,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,high,2,astra,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,high,3,astra,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,medium,1,astra,0.0,19,0,19.0
+r04,GPT-6.2 Sol,medium,2,astra,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,medium,3,astra,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,xhigh,1,astra,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,xhigh,2,astra,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,xhigh,3,astra,60.0,19,20.0,99.0
+r04,GPT-6.3 Astra,high,1,astra,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,high,2,astra,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,high,3,astra,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,medium,1,astra,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,medium,2,astra,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,medium,3,astra,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,xhigh,1,astra,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,xhigh,2,astra,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,xhigh,3,astra,60.0,20,20.0,100.0
+r05,Claude Opus 5.6,high,1,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,2,astra,60.0,20,20.0,100.0
+r05,Claude Opus 5.6,high,3,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,4,astra,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,high,5,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,6,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,7,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,8,astra,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,high,9,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,high,10,astra,60.0,20,20.0,100.0
+r05,Claude Opus 5.6,medium,1,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,medium,2,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,medium,3,astra,60.0,20,10.0,90.0
+r05,Claude Opus 5.6,xhigh,1,astra,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,xhigh,2,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,xhigh,3,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,xhigh,4,astra,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,xhigh,5,astra,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,xhigh,6,astra,45.0,20,15.0,80.0
+r05,Claude Opus 5.6,xhigh,7,astra,30.0,20,10.0,60.0
+r05,Claude Opus 5.6,xhigh,8,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,xhigh,9,astra,60.0,20,15.0,95.0
+r05,Claude Opus 5.6,xhigh,10,astra,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,high,1,astra,30.0,20,5.0,55.0
+r05,Gemini 4 Neon,high,2,astra,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,high,3,astra,30.0,20,10.0,60.0
+r05,Gemini 4 Neon,medium,1,astra,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,medium,2,astra,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,medium,3,astra,60.0,20,10.0,90.0
+r05,Gemini 4 Neon,xhigh,1,astra,60.0,20,15.0,95.0
+r05,Gemini 4 Neon,xhigh,2,astra,30.0,20,5.0,55.0
+r05,Gemini 4 Neon,xhigh,3,astra,30.0,20,5.0,55.0
+r05,GPT-6.2 Sol,high,1,astra,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,high,2,astra,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,high,3,astra,60.0,20,20.0,100.0
+r05,GPT-6.2 Sol,medium,1,astra,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,medium,2,astra,60.0,20,20.0,100.0
+r05,GPT-6.2 Sol,medium,3,astra,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,xhigh,1,astra,60.0,20,20.0,100.0
+r05,GPT-6.2 Sol,xhigh,2,astra,30.0,20,10.0,60.0
+r05,GPT-6.2 Sol,xhigh,3,astra,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,high,1,astra,60.0,20,20.0,100.0
+r05,GPT-6.3 Astra,high,2,astra,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,high,3,astra,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,medium,1,astra,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,medium,2,astra,60.0,20,15.0,95.0
+r05,GPT-6.3 Astra,medium,3,astra,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,xhigh,1,astra,60.0,20,20.0,100.0
+r05,GPT-6.3 Astra,xhigh,2,astra,30.0,20,10.0,60.0
+r05,GPT-6.3 Astra,xhigh,3,astra,30.0,20,10.0,60.0
+r06,Claude Opus 5.6,high,1,astra,36.0,20,20.0,76.0
+r06,Claude Opus 5.6,high,2,astra,24.0,20,15.0,59.0
+r06,Claude Opus 5.6,high,3,astra,36.0,20,13.3,69.3
+r06,Claude Opus 5.6,medium,1,astra,36.0,20,10.0,66.0
+r06,Claude Opus 5.6,medium,2,astra,36.0,20,16.7,72.7
+r06,Claude Opus 5.6,medium,3,astra,36.0,20,13.3,69.3
+r06,Claude Opus 5.6,xhigh,1,astra,36.0,20,13.3,69.3
+r06,Claude Opus 5.6,xhigh,2,astra,36.0,20,13.3,69.3
+r06,Claude Opus 5.6,xhigh,3,astra,36.0,20,13.3,69.3
+r06,Gemini 4 Neon,high,1,astra,48.0,20,12.5,80.5
+r06,Gemini 4 Neon,high,2,astra,36.0,20,13.3,69.3
+r06,Gemini 4 Neon,high,3,astra,24.0,20,10.0,54.0
+r06,Gemini 4 Neon,medium,1,astra,24.0,19,20.0,63.0
+r06,Gemini 4 Neon,medium,2,astra,12.0,20,5.0,37.0
+r06,Gemini 4 Neon,medium,3,astra,24.0,20,15.0,59.0
+r06,Gemini 4 Neon,xhigh,1,astra,48.0,20,12.5,80.5
+r06,Gemini 4 Neon,xhigh,2,astra,48.0,20,15.0,83.0
+r06,Gemini 4 Neon,xhigh,3,astra,48.0,20,12.5,80.5
+r06,GPT-6.2 Sol,high,1,astra,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,high,2,astra,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,high,3,astra,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,medium,1,astra,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,medium,2,astra,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,medium,3,astra,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,xhigh,1,astra,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,xhigh,2,astra,24.0,20,20.0,64.0
+r06,GPT-6.2 Sol,xhigh,3,astra,24.0,20,20.0,64.0
+r06,GPT-6.3 Astra,high,1,astra,48.0,20,15.0,83.0
+r06,GPT-6.3 Astra,high,2,astra,48.0,20,15.0,83.0
+r06,GPT-6.3 Astra,high,3,astra,36.0,20,20.0,76.0
+r06,GPT-6.3 Astra,medium,1,astra,36.0,20,20.0,76.0
+r06,GPT-6.3 Astra,medium,2,astra,36.0,20,20.0,76.0
+r06,GPT-6.3 Astra,medium,3,astra,36.0,20,20.0,76.0
+r06,GPT-6.3 Astra,xhigh,1,astra,48.0,20,15.0,83.0
+r06,GPT-6.3 Astra,xhigh,2,astra,36.0,20,16.7,72.7
+r06,GPT-6.3 Astra,xhigh,3,astra,48.0,20,15.0,83.0
+r07,Claude Opus 5.6,high,1,astra,30.0,20,13.3,63.3
+r07,Claude Opus 5.6,high,2,astra,25.7,20,10.0,55.7
+r07,Claude Opus 5.6,high,3,astra,30.0,20,13.3,63.3
+r07,Claude Opus 5.6,medium,1,astra,30.0,20,13.3,63.3
+r07,Claude Opus 5.6,medium,2,astra,25.7,20,20.0,65.7
+r07,Claude Opus 5.6,medium,3,astra,30.0,20,20.0,70.0
+r07,Claude Opus 5.6,xhigh,1,astra,25.7,20,10.0,55.7
+r07,Claude Opus 5.6,xhigh,2,astra,30.0,20,13.3,63.3
+r07,Claude Opus 5.6,xhigh,3,astra,30.0,20,13.3,63.3
+r07,Gemini 4 Neon,high,1,astra,25.7,20,20.0,65.7
+r07,Gemini 4 Neon,high,2,astra,25.7,20,20.0,65.7
+r07,Gemini 4 Neon,high,3,astra,21.4,20,16.7,58.1
+r07,Gemini 4 Neon,medium,1,astra,25.7,20,20.0,65.7
+r07,Gemini 4 Neon,medium,2,astra,25.7,20,20.0,65.7
+r07,Gemini 4 Neon,medium,3,astra,19.3,20,20.0,59.3
+r07,Gemini 4 Neon,xhigh,1,astra,30.0,19,16.7,65.7
+r07,Gemini 4 Neon,xhigh,2,astra,25.7,19,10.0,54.7
+r07,Gemini 4 Neon,xhigh,3,astra,25.7,19,20.0,64.7
+r07,GPT-6.2 Sol,high,1,astra,25.7,20,20.0,65.7
+r07,GPT-6.2 Sol,high,2,astra,12.9,20,10.0,42.9
+r07,GPT-6.2 Sol,high,3,astra,12.9,20,10.0,42.9
+r07,GPT-6.2 Sol,medium,1,astra,12.9,19,10.0,41.9
+r07,GPT-6.2 Sol,medium,2,astra,25.7,20,20.0,65.7
+r07,GPT-6.2 Sol,medium,3,astra,25.7,20,20.0,65.7
+r07,GPT-6.2 Sol,xhigh,1,astra,12.9,20,10.0,42.9
+r07,GPT-6.2 Sol,xhigh,2,astra,12.9,20,10.0,42.9
+r07,GPT-6.2 Sol,xhigh,3,astra,12.9,20,10.0,42.9
+r07,GPT-6.3 Astra,high,1,astra,42.9,20,20.0,82.9
+r07,GPT-6.3 Astra,high,2,astra,25.7,20,20.0,65.7
+r07,GPT-6.3 Astra,high,3,astra,25.7,20,20.0,65.7
+r07,GPT-6.3 Astra,medium,1,astra,25.7,20,20.0,65.7
+r07,GPT-6.3 Astra,medium,2,astra,25.7,20,20.0,65.7
+r07,GPT-6.3 Astra,medium,3,astra,25.7,20,20.0,65.7
+r07,GPT-6.3 Astra,xhigh,1,astra,30.0,20,20.0,70.0
+r07,GPT-6.3 Astra,xhigh,2,astra,30.0,20,20.0,70.0
+r07,GPT-6.3 Astra,xhigh,3,astra,30.0,20,20.0,70.0
+r08,Claude Opus 5.6,high,1,astra,25.4,19,10.0,54.4
+r08,Claude Opus 5.6,high,2,astra,39.2,19,7.5,65.7
+r08,Claude Opus 5.6,high,3,astra,25.4,19,10.0,54.4
+r08,Claude Opus 5.6,medium,1,astra,32.3,19,7.5,58.8
+r08,Claude Opus 5.6,medium,2,astra,32.3,19,6.7,58.0
+r08,Claude Opus 5.6,medium,3,astra,39.2,19,7.5,65.7
+r08,Claude Opus 5.6,xhigh,1,astra,39.2,19,7.5,65.7
+r08,Claude Opus 5.6,xhigh,2,astra,32.3,20,6.7,59.0
+r08,Claude Opus 5.6,xhigh,3,astra,32.3,19,5.0,56.3
+r08,Gemini 4 Neon,high,1,astra,18.5,20,10.0,48.5
+r08,Gemini 4 Neon,high,2,astra,18.5,20,10.0,48.5
+r08,Gemini 4 Neon,high,3,astra,32.3,20,13.3,65.6
+r08,Gemini 4 Neon,medium,1,astra,4.6,20,5.0,29.6
+r08,Gemini 4 Neon,medium,2,astra,18.5,20,10.0,48.5
+r08,Gemini 4 Neon,medium,3,astra,0.0,20,0.0,20.0
+r08,Gemini 4 Neon,xhigh,1,astra,18.5,20,10.0,48.5
+r08,Gemini 4 Neon,xhigh,2,astra,32.3,20,13.3,65.6
+r08,Gemini 4 Neon,xhigh,3,astra,46.2,20,12.5,78.7
+r08,GPT-6.2 Sol,high,1,astra,18.5,20,10.0,48.5
+r08,GPT-6.2 Sol,high,2,astra,32.3,19,13.3,64.6
+r08,GPT-6.2 Sol,high,3,astra,32.3,19,13.3,64.6
+r08,GPT-6.2 Sol,medium,1,astra,32.3,20,16.7,69.0
+r08,GPT-6.2 Sol,medium,2,astra,32.3,19,13.3,64.6
+r08,GPT-6.2 Sol,medium,3,astra,32.3,19,13.3,64.6
+r08,GPT-6.2 Sol,xhigh,1,astra,32.3,19,13.3,64.6
+r08,GPT-6.2 Sol,xhigh,2,astra,32.3,19,13.3,64.6
+r08,GPT-6.2 Sol,xhigh,3,astra,32.3,19,10.0,61.3
+r08,GPT-6.3 Astra,high,1,astra,30.0,19,13.3,62.3
+r08,GPT-6.3 Astra,high,2,astra,32.3,19,16.7,68.0
+r08,GPT-6.3 Astra,high,3,astra,32.3,19,13.3,64.6
+r08,GPT-6.3 Astra,medium,1,astra,32.3,19,13.3,64.6
+r08,GPT-6.3 Astra,medium,2,astra,32.3,19,13.3,64.6
+r08,GPT-6.3 Astra,medium,3,astra,32.3,19,16.7,68.0
+r08,GPT-6.3 Astra,xhigh,1,astra,39.2,19,12.5,70.7
+r08,GPT-6.3 Astra,xhigh,2,astra,32.3,19,16.7,68.0
+r08,GPT-6.3 Astra,xhigh,3,astra,32.3,19,16.7,68.0
+r09,Claude Opus 5.6,high,1,astra,38.8,20,12.0,70.8
+r09,Claude Opus 5.6,high,2,astra,44.1,20,11.7,75.8
+r09,Claude Opus 5.6,high,3,astra,40.6,20,14.0,74.6
+r09,Claude Opus 5.6,medium,1,astra,44.1,20,11.7,75.8
+r09,Claude Opus 5.6,medium,2,astra,38.8,20,14.0,72.8
+r09,Claude Opus 5.6,medium,3,astra,35.3,20,12.5,67.8
+r09,Claude Opus 5.6,xhigh,1,astra,42.4,20,16.7,79.0
+r09,Claude Opus 5.6,xhigh,2,astra,38.8,20,14.0,72.8
+r09,Claude Opus 5.6,xhigh,3,astra,44.1,20,13.3,77.5
+r09,Gemini 4 Neon,high,1,astra,28.2,20,17.5,65.7
+r09,Gemini 4 Neon,high,2,astra,24.7,20,16.7,61.4
+r09,Gemini 4 Neon,high,3,astra,28.2,20,20.0,68.2
+r09,Gemini 4 Neon,medium,1,astra,24.7,20,20.0,64.7
+r09,Gemini 4 Neon,medium,2,astra,21.2,20,20.0,61.2
+r09,Gemini 4 Neon,medium,3,astra,14.1,20,20.0,54.1
+r09,Gemini 4 Neon,xhigh,1,astra,31.8,20,18.0,69.8
+r09,Gemini 4 Neon,xhigh,2,astra,38.8,19,16.0,73.8
+r09,Gemini 4 Neon,xhigh,3,astra,28.2,20,20.0,68.2
+r09,GPT-6.2 Sol,high,1,astra,28.2,19,17.5,64.7
+r09,GPT-6.2 Sol,high,2,astra,38.8,20,16.0,74.8
+r09,GPT-6.2 Sol,high,3,astra,28.2,20,17.5,65.7
+r09,GPT-6.2 Sol,medium,1,astra,38.8,20,16.0,74.8
+r09,GPT-6.2 Sol,medium,2,astra,28.2,20,17.5,65.7
+r09,GPT-6.2 Sol,medium,3,astra,24.7,20,16.7,61.4
+r09,GPT-6.2 Sol,xhigh,1,astra,38.8,20,16.0,74.8
+r09,GPT-6.2 Sol,xhigh,2,astra,35.3,20,15.0,70.3
+r09,GPT-6.2 Sol,xhigh,3,astra,24.7,20,13.3,58.0
+r09,GPT-6.3 Astra,high,1,astra,42.4,20,18.3,80.7
+r09,GPT-6.3 Astra,high,2,astra,38.8,20,18.0,76.8
+r09,GPT-6.3 Astra,high,3,astra,42.4,20,18.3,80.7
+r09,GPT-6.3 Astra,medium,1,astra,38.8,20,18.0,76.8
+r09,GPT-6.3 Astra,medium,2,astra,38.8,20,18.0,76.8
+r09,GPT-6.3 Astra,medium,3,astra,38.8,20,20.0,78.8
+r09,GPT-6.3 Astra,xhigh,1,astra,42.4,20,16.7,79.0
+r09,GPT-6.3 Astra,xhigh,2,astra,38.8,20,20.0,78.8
+r09,GPT-6.3 Astra,xhigh,3,astra,42.4,20,20.0,82.4
+r10,Claude Opus 5.6,high,1,astra,60,20,20,100
+r10,Claude Opus 5.6,high,2,astra,60,20,20,100
+r10,Claude Opus 5.6,high,3,astra,60,20,20,100
+r10,Claude Opus 5.6,medium,1,astra,60,20,20,100
+r10,Claude Opus 5.6,medium,2,astra,60,20,20,100
+r10,Claude Opus 5.6,medium,3,astra,60,20,20,100
+r10,Claude Opus 5.6,xhigh,1,astra,60,20,20,100
+r10,Claude Opus 5.6,xhigh,2,astra,60,20,20,100
+r10,Claude Opus 5.6,xhigh,3,astra,60,20,20,100
+r10,Gemini 4 Neon,high,1,astra,60,20,20,100
+r10,Gemini 4 Neon,high,2,astra,60,20,20,100
+r10,Gemini 4 Neon,high,3,astra,60,20,20,100
+r10,Gemini 4 Neon,medium,1,astra,60,20,20,100
+r10,Gemini 4 Neon,medium,2,astra,60,20,20,100
+r10,Gemini 4 Neon,medium,3,astra,60,20,20,100
+r10,Gemini 4 Neon,xhigh,1,astra,60,20,20,100
+r10,Gemini 4 Neon,xhigh,2,astra,60,19,20,99
+r10,Gemini 4 Neon,xhigh,3,astra,60,20,20,100
+r10,GPT-6.2 Sol,high,1,astra,60,20,20,100
+r10,GPT-6.2 Sol,high,2,astra,60,20,20,100
+r10,GPT-6.2 Sol,high,3,astra,60,20,20,100
+r10,GPT-6.2 Sol,medium,1,astra,60,20,20,100
+r10,GPT-6.2 Sol,medium,2,astra,60,20,20,100
+r10,GPT-6.2 Sol,medium,3,astra,60,20,20,100
+r10,GPT-6.2 Sol,xhigh,1,astra,60,20,20,100
+r10,GPT-6.2 Sol,xhigh,2,astra,60,20,20,100
+r10,GPT-6.2 Sol,xhigh,3,astra,60,20,20,100
+r10,GPT-6.3 Astra,high,1,astra,60,20,20,100
+r10,GPT-6.3 Astra,high,2,astra,60,20,20,100
+r10,GPT-6.3 Astra,high,3,astra,60,20,20,100
+r10,GPT-6.3 Astra,medium,1,astra,60,20,20,100
+r10,GPT-6.3 Astra,medium,2,astra,60,20,20,100
+r10,GPT-6.3 Astra,medium,3,astra,60,20,20,100
+r10,GPT-6.3 Astra,xhigh,1,astra,60,20,20,100
+r10,GPT-6.3 Astra,xhigh,2,astra,60,20,20,100
+r10,GPT-6.3 Astra,xhigh,3,astra,60,20,20,100
+r01,Claude Opus 5.6,high,1,neon,60,20,20,100
+r01,Claude Opus 5.6,high,2,neon,60,20,20,100
+r01,Claude Opus 5.6,high,3,neon,60,20,20,100
+r01,Claude Opus 5.6,medium,1,neon,60,20,20,100
+r01,Claude Opus 5.6,medium,2,neon,60,20,20,100
+r01,Claude Opus 5.6,medium,3,neon,60,20,20,100
+r01,Claude Opus 5.6,xhigh,1,neon,60,20,20,100
+r01,Claude Opus 5.6,xhigh,2,neon,60,20,20,100
+r01,Claude Opus 5.6,xhigh,3,neon,60,20,20,100
+r01,Gemini 4 Neon,high,1,neon,60,19,20,99
+r01,Gemini 4 Neon,high,2,neon,60,19,20,99
+r01,Gemini 4 Neon,high,3,neon,60,19,20,99
+r01,Gemini 4 Neon,medium,1,neon,60,19,20,99
+r01,Gemini 4 Neon,medium,2,neon,60,19,20,99
+r01,Gemini 4 Neon,medium,3,neon,60,19,20,99
+r01,Gemini 4 Neon,xhigh,1,neon,60,19,20,99
+r01,Gemini 4 Neon,xhigh,2,neon,60,18,20,98
+r01,Gemini 4 Neon,xhigh,3,neon,60,19,20,99
+r01,GPT-6.2 Sol,high,1,neon,60,20,20,100
+r01,GPT-6.2 Sol,high,2,neon,60,20,20,100
+r01,GPT-6.2 Sol,high,3,neon,60,20,20,100
+r01,GPT-6.2 Sol,medium,1,neon,60,20,20,100
+r01,GPT-6.2 Sol,medium,2,neon,60,20,20,100
+r01,GPT-6.2 Sol,medium,3,neon,60,20,20,100
+r01,GPT-6.2 Sol,xhigh,1,neon,60,20,20,100
+r01,GPT-6.2 Sol,xhigh,2,neon,60,20,20,100
+r01,GPT-6.2 Sol,xhigh,3,neon,60,20,20,100
+r01,GPT-6.3 Astra,high,1,neon,60,20,20,100
+r01,GPT-6.3 Astra,high,2,neon,60,20,20,100
+r01,GPT-6.3 Astra,high,3,neon,60,20,20,100
+r01,GPT-6.3 Astra,medium,1,neon,60,20,20,100
+r01,GPT-6.3 Astra,medium,2,neon,60,20,20,100
+r01,GPT-6.3 Astra,medium,3,neon,60,20,20,100
+r01,GPT-6.3 Astra,xhigh,1,neon,60,20,20,100
+r01,GPT-6.3 Astra,xhigh,2,neon,60,20,20,100
+r01,GPT-6.3 Astra,xhigh,3,neon,60,20,20,100
+r02,Claude Opus 5.6,high,1,neon,26.7,20,12.5,59.2
+r02,Claude Opus 5.6,high,2,neon,33.3,20,15.0,68.3
+r02,Claude Opus 5.6,high,3,neon,30.0,20,17.8,67.8
+r02,Claude Opus 5.6,medium,1,neon,26.7,20,11.2,57.9
+r02,Claude Opus 5.6,medium,2,neon,13.3,20,12.5,45.8
+r02,Claude Opus 5.6,medium,3,neon,20.0,20,13.3,53.3
+r02,Claude Opus 5.6,xhigh,1,neon,25.0,20,12.5,57.5
+r02,Claude Opus 5.6,xhigh,2,neon,33.3,20,11.2,64.6
+r02,Claude Opus 5.6,xhigh,3,neon,23.3,20,12.9,56.2
+r02,Gemini 4 Neon,high,1,neon,15.0,20,15.0,50.0
+r02,Gemini 4 Neon,high,2,neon,28.3,20,12.9,61.2
+r02,Gemini 4 Neon,high,3,neon,20.0,20,15.0,55.0
+r02,Gemini 4 Neon,medium,1,neon,10.0,20,16.7,46.7
+r02,Gemini 4 Neon,medium,2,neon,3.3,20,5.0,28.3
+r02,Gemini 4 Neon,medium,3,neon,3.3,20,10.0,33.3
+r02,Gemini 4 Neon,xhigh,1,neon,31.7,20,15.0,66.7
+r02,Gemini 4 Neon,xhigh,2,neon,35.0,20,17.5,72.5
+r02,Gemini 4 Neon,xhigh,3,neon,26.7,20,15.0,61.7
+r02,GPT-6.2 Sol,high,1,neon,13.3,20,12.5,45.8
+r02,GPT-6.2 Sol,high,2,neon,13.3,20,15.0,48.3
+r02,GPT-6.2 Sol,high,3,neon,20.0,19,17.5,56.5
+r02,GPT-6.2 Sol,medium,1,neon,3.3,20,5.0,28.3
+r02,GPT-6.2 Sol,medium,2,neon,6.7,20,15.0,41.7
+r02,GPT-6.2 Sol,medium,3,neon,6.7,19,15.0,40.7
+r02,GPT-6.2 Sol,xhigh,1,neon,10.0,20,13.3,43.3
+r02,GPT-6.2 Sol,xhigh,2,neon,20.0,19,17.5,56.5
+r02,GPT-6.2 Sol,xhigh,3,neon,20.0,20,17.5,57.5
+r02,GPT-6.3 Astra,high,1,neon,23.3,19,18.0,60.3
+r02,GPT-6.3 Astra,high,2,neon,23.3,19,20.0,62.3
+r02,GPT-6.3 Astra,high,3,neon,23.3,20,18.0,61.3
+r02,GPT-6.3 Astra,medium,1,neon,20.0,19,20.0,59.0
+r02,GPT-6.3 Astra,medium,2,neon,13.3,19,17.5,49.8
+r02,GPT-6.3 Astra,medium,3,neon,23.3,20,14.0,57.3
+r02,GPT-6.3 Astra,xhigh,1,neon,23.3,19,20.0,62.3
+r02,GPT-6.3 Astra,xhigh,2,neon,20.0,20,20.0,60.0
+r02,GPT-6.3 Astra,xhigh,3,neon,26.7,20,20.0,66.7
+r03,Claude Opus 5.6,high,1,neon,12.0,20,5.0,37.0
+r03,Claude Opus 5.6,high,2,neon,18.0,20,10.0,48.0
+r03,Claude Opus 5.6,high,3,neon,6.0,20,5.0,31.0
+r03,Claude Opus 5.6,medium,1,neon,24.0,20,15.0,59.0
+r03,Claude Opus 5.6,medium,2,neon,12.0,20,5.0,37.0
+r03,Claude Opus 5.6,medium,3,neon,12.0,20,10.0,42.0
+r03,Claude Opus 5.6,xhigh,1,neon,12.0,20,5.0,37.0
+r03,Claude Opus 5.6,xhigh,2,neon,12.0,20,10.0,42.0
+r03,Claude Opus 5.6,xhigh,3,neon,12.0,20,5.0,37.0
+r03,Gemini 4 Neon,high,1,neon,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,high,2,neon,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,high,3,neon,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,medium,1,neon,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,medium,2,neon,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,medium,3,neon,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,xhigh,1,neon,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,xhigh,2,neon,0.0,20,0.0,20.0
+r03,Gemini 4 Neon,xhigh,3,neon,0.0,20,0.0,20.0
+r03,GPT-6.2 Sol,high,1,neon,0.0,20,0.0,20.0
+r03,GPT-6.2 Sol,high,2,neon,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,high,3,neon,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,medium,1,neon,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,medium,2,neon,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,medium,3,neon,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,xhigh,1,neon,0.0,20,0.0,20.0
+r03,GPT-6.2 Sol,xhigh,2,neon,12.0,20,10.0,42.0
+r03,GPT-6.2 Sol,xhigh,3,neon,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,high,1,neon,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,high,2,neon,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,high,3,neon,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,medium,1,neon,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,medium,2,neon,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,medium,3,neon,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,xhigh,1,neon,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,xhigh,2,neon,12.0,20,10.0,42.0
+r03,GPT-6.3 Astra,xhigh,3,neon,12.0,20,10.0,42.0
+r04,Claude Opus 5.6,high,1,neon,60.0,19,10.0,89.0
+r04,Claude Opus 5.6,high,2,neon,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,high,3,neon,60.0,19,10.0,89.0
+r04,Claude Opus 5.6,medium,1,neon,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,medium,2,neon,0.0,19,0,19.0
+r04,Claude Opus 5.6,medium,3,neon,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,xhigh,1,neon,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,xhigh,2,neon,60.0,20,10.0,90.0
+r04,Claude Opus 5.6,xhigh,3,neon,60.0,20,10.0,90.0
+r04,Gemini 4 Neon,high,1,neon,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,high,2,neon,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,high,3,neon,60.0,19,20.0,99.0
+r04,Gemini 4 Neon,medium,1,neon,60.0,20,10.0,90.0
+r04,Gemini 4 Neon,medium,2,neon,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,medium,3,neon,60.0,20,20.0,100.0
+r04,Gemini 4 Neon,xhigh,1,neon,60.0,19,20.0,99.0
+r04,Gemini 4 Neon,xhigh,2,neon,60.0,19,20.0,99.0
+r04,Gemini 4 Neon,xhigh,3,neon,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,high,1,neon,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,high,2,neon,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,high,3,neon,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,medium,1,neon,0.0,19,0,19.0
+r04,GPT-6.2 Sol,medium,2,neon,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,medium,3,neon,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,xhigh,1,neon,60.0,20,20.0,100.0
+r04,GPT-6.2 Sol,xhigh,2,neon,60.0,19,20.0,99.0
+r04,GPT-6.2 Sol,xhigh,3,neon,60.0,19,20.0,99.0
+r04,GPT-6.3 Astra,high,1,neon,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,high,2,neon,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,high,3,neon,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,medium,1,neon,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,medium,2,neon,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,medium,3,neon,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,xhigh,1,neon,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,xhigh,2,neon,60.0,20,20.0,100.0
+r04,GPT-6.3 Astra,xhigh,3,neon,60.0,20,20.0,100.0
+r05,Claude Opus 5.6,high,1,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,high,2,neon,40.0,20,20.0,80.0
+r05,Claude Opus 5.6,high,3,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,high,4,neon,20.0,20,10.0,50.0
+r05,Claude Opus 5.6,high,5,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,high,6,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,high,7,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,high,8,neon,20.0,20,10.0,50.0
+r05,Claude Opus 5.6,high,9,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,high,10,neon,40.0,20,20.0,80.0
+r05,Claude Opus 5.6,medium,1,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,medium,2,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,medium,3,neon,40.0,20,10.0,70.0
+r05,Claude Opus 5.6,xhigh,1,neon,20.0,20,10.0,50.0
+r05,Claude Opus 5.6,xhigh,2,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,xhigh,3,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,xhigh,4,neon,40.0,20,20.0,80.0
+r05,Claude Opus 5.6,xhigh,5,neon,20.0,20,10.0,50.0
+r05,Claude Opus 5.6,xhigh,6,neon,30.0,20,15.0,65.0
+r05,Claude Opus 5.6,xhigh,7,neon,20.0,20,10.0,50.0
+r05,Claude Opus 5.6,xhigh,8,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,xhigh,9,neon,40.0,20,15.0,75.0
+r05,Claude Opus 5.6,xhigh,10,neon,60.0,20,10.0,90.0
+r05,Gemini 4 Neon,high,1,neon,20.0,20,5.0,45.0
+r05,Gemini 4 Neon,high,2,neon,40.0,20,15.0,75.0
+r05,Gemini 4 Neon,high,3,neon,20.0,20,10.0,50.0
+r05,Gemini 4 Neon,medium,1,neon,40.0,20,15.0,75.0
+r05,Gemini 4 Neon,medium,2,neon,40.0,20,15.0,75.0
+r05,Gemini 4 Neon,medium,3,neon,40.0,20,10.0,70.0
+r05,Gemini 4 Neon,xhigh,1,neon,40.0,20,15.0,75.0
+r05,Gemini 4 Neon,xhigh,2,neon,20.0,20,5.0,45.0
+r05,Gemini 4 Neon,xhigh,3,neon,20.0,20,5.0,45.0
+r05,GPT-6.2 Sol,high,1,neon,20.0,20,10.0,50.0
+r05,GPT-6.2 Sol,high,2,neon,20.0,20,10.0,50.0
+r05,GPT-6.2 Sol,high,3,neon,40.0,20,20.0,80.0
+r05,GPT-6.2 Sol,medium,1,neon,20.0,20,10.0,50.0
+r05,GPT-6.2 Sol,medium,2,neon,40.0,20,20.0,80.0
+r05,GPT-6.2 Sol,medium,3,neon,20.0,20,10.0,50.0
+r05,GPT-6.2 Sol,xhigh,1,neon,40.0,20,20.0,80.0
+r05,GPT-6.2 Sol,xhigh,2,neon,20.0,20,10.0,50.0
+r05,GPT-6.2 Sol,xhigh,3,neon,20.0,20,10.0,50.0
+r05,GPT-6.3 Astra,high,1,neon,40.0,20,20.0,80.0
+r05,GPT-6.3 Astra,high,2,neon,20.0,20,10.0,50.0
+r05,GPT-6.3 Astra,high,3,neon,20.0,20,10.0,50.0
+r05,GPT-6.3 Astra,medium,1,neon,20.0,20,10.0,50.0
+r05,GPT-6.3 Astra,medium,2,neon,40.0,20,15.0,75.0
+r05,GPT-6.3 Astra,medium,3,neon,20.0,20,10.0,50.0
+r05,GPT-6.3 Astra,xhigh,1,neon,40.0,20,20.0,80.0
+r05,GPT-6.3 Astra,xhigh,2,neon,20.0,20,10.0,50.0
+r05,GPT-6.3 Astra,xhigh,3,neon,20.0,20,10.0,50.0
+r06,Claude Opus 5.6,high,1,neon,30.0,20,20.0,70.0
+r06,Claude Opus 5.6,high,2,neon,15.0,20,5.0,40.0
+r06,Claude Opus 5.6,high,3,neon,30.0,20,10.0,60.0
+r06,Claude Opus 5.6,medium,1,neon,30.0,20,10.0,60.0
+r06,Claude Opus 5.6,medium,2,neon,30.0,20,15.0,65.0
+r06,Claude Opus 5.6,medium,3,neon,30.0,20,10.0,60.0
+r06,Claude Opus 5.6,xhigh,1,neon,30.0,20,10.0,60.0
+r06,Claude Opus 5.6,xhigh,2,neon,30.0,20,10.0,60.0
+r06,Claude Opus 5.6,xhigh,3,neon,30.0,20,10.0,60.0
+r06,Gemini 4 Neon,high,1,neon,45.0,20,13.3,78.3
+r06,Gemini 4 Neon,high,2,neon,30.0,20,10.0,60.0
+r06,Gemini 4 Neon,high,3,neon,15.0,20,5.0,40.0
+r06,Gemini 4 Neon,medium,1,neon,15.0,19,10.0,44.0
+r06,Gemini 4 Neon,medium,2,neon,0.0,20,0.0,20.0
+r06,Gemini 4 Neon,medium,3,neon,15.0,20,5.0,40.0
+r06,Gemini 4 Neon,xhigh,1,neon,45.0,20,10.0,75.0
+r06,Gemini 4 Neon,xhigh,2,neon,45.0,20,13.3,78.3
+r06,Gemini 4 Neon,xhigh,3,neon,45.0,20,13.3,78.3
+r06,GPT-6.2 Sol,high,1,neon,15.0,20,10.0,45.0
+r06,GPT-6.2 Sol,high,2,neon,15.0,20,10.0,45.0
+r06,GPT-6.2 Sol,high,3,neon,15.0,20,10.0,45.0
+r06,GPT-6.2 Sol,medium,1,neon,15.0,20,10.0,45.0
+r06,GPT-6.2 Sol,medium,2,neon,15.0,20,10.0,45.0
+r06,GPT-6.2 Sol,medium,3,neon,15.0,20,10.0,45.0
+r06,GPT-6.2 Sol,xhigh,1,neon,15.0,20,10.0,45.0
+r06,GPT-6.2 Sol,xhigh,2,neon,15.0,20,10.0,45.0
+r06,GPT-6.2 Sol,xhigh,3,neon,15.0,20,10.0,45.0
+r06,GPT-6.3 Astra,high,1,neon,45.0,20,13.3,78.3
+r06,GPT-6.3 Astra,high,2,neon,45.0,20,13.3,78.3
+r06,GPT-6.3 Astra,high,3,neon,30.0,20,20.0,70.0
+r06,GPT-6.3 Astra,medium,1,neon,30.0,20,20.0,70.0
+r06,GPT-6.3 Astra,medium,2,neon,30.0,20,20.0,70.0
+r06,GPT-6.3 Astra,medium,3,neon,30.0,20,20.0,70.0
+r06,GPT-6.3 Astra,xhigh,1,neon,45.0,20,16.7,81.7
+r06,GPT-6.3 Astra,xhigh,2,neon,30.0,20,15.0,65.0
+r06,GPT-6.3 Astra,xhigh,3,neon,45.0,20,13.3,78.3
+r07,Claude Opus 5.6,high,1,neon,32.3,20,13.3,65.6
+r07,Claude Opus 5.6,high,2,neon,27.7,20,10.0,57.7
+r07,Claude Opus 5.6,high,3,neon,32.3,20,13.3,65.6
+r07,Claude Opus 5.6,medium,1,neon,32.3,20,13.3,65.6
+r07,Claude Opus 5.6,medium,2,neon,27.7,20,20.0,67.7
+r07,Claude Opus 5.6,medium,3,neon,32.3,20,20.0,72.3
+r07,Claude Opus 5.6,xhigh,1,neon,27.7,20,10.0,57.7
+r07,Claude Opus 5.6,xhigh,2,neon,32.3,20,13.3,65.6
+r07,Claude Opus 5.6,xhigh,3,neon,32.3,20,13.3,65.6
+r07,Gemini 4 Neon,high,1,neon,27.7,20,20.0,67.7
+r07,Gemini 4 Neon,high,2,neon,27.7,20,20.0,67.7
+r07,Gemini 4 Neon,high,3,neon,27.7,20,20.0,67.7
+r07,Gemini 4 Neon,medium,1,neon,27.7,20,20.0,67.7
+r07,Gemini 4 Neon,medium,2,neon,27.7,20,20.0,67.7
+r07,Gemini 4 Neon,medium,3,neon,20.8,20,20.0,60.8
+r07,Gemini 4 Neon,xhigh,1,neon,41.5,19,20.0,80.5
+r07,Gemini 4 Neon,xhigh,2,neon,27.7,19,10.0,56.7
+r07,Gemini 4 Neon,xhigh,3,neon,27.7,19,20.0,66.7
+r07,GPT-6.2 Sol,high,1,neon,27.7,20,20.0,67.7
+r07,GPT-6.2 Sol,high,2,neon,13.8,20,10.0,43.8
+r07,GPT-6.2 Sol,high,3,neon,13.8,20,10.0,43.8
+r07,GPT-6.2 Sol,medium,1,neon,13.8,19,10.0,42.8
+r07,GPT-6.2 Sol,medium,2,neon,27.7,20,20.0,67.7
+r07,GPT-6.2 Sol,medium,3,neon,27.7,20,20.0,67.7
+r07,GPT-6.2 Sol,xhigh,1,neon,13.8,20,10.0,43.8
+r07,GPT-6.2 Sol,xhigh,2,neon,13.8,20,10.0,43.8
+r07,GPT-6.2 Sol,xhigh,3,neon,13.8,20,10.0,43.8
+r07,GPT-6.3 Astra,high,1,neon,32.3,20,20.0,72.3
+r07,GPT-6.3 Astra,high,2,neon,27.7,20,20.0,67.7
+r07,GPT-6.3 Astra,high,3,neon,27.7,20,20.0,67.7
+r07,GPT-6.3 Astra,medium,1,neon,27.7,20,20.0,67.7
+r07,GPT-6.3 Astra,medium,2,neon,27.7,20,20.0,67.7
+r07,GPT-6.3 Astra,medium,3,neon,27.7,20,20.0,67.7
+r07,GPT-6.3 Astra,xhigh,1,neon,32.3,20,20.0,72.3
+r07,GPT-6.3 Astra,xhigh,2,neon,32.3,20,20.0,72.3
+r07,GPT-6.3 Astra,xhigh,3,neon,32.3,20,20.0,72.3
+r08,Claude Opus 5.6,high,1,neon,30.0,19,10.0,59.0
+r08,Claude Opus 5.6,high,2,neon,35.5,19,10.0,64.5
+r08,Claude Opus 5.6,high,3,neon,30.0,19,10.0,59.0
+r08,Claude Opus 5.6,medium,1,neon,27.3,19,10.0,56.3
+r08,Claude Opus 5.6,medium,2,neon,27.3,19,10.0,56.3
+r08,Claude Opus 5.6,medium,3,neon,35.5,19,10.0,64.5
+r08,Claude Opus 5.6,xhigh,1,neon,35.5,19,10.0,64.5
+r08,Claude Opus 5.6,xhigh,2,neon,27.3,20,10.0,57.3
+r08,Claude Opus 5.6,xhigh,3,neon,38.2,19,5.0,62.2
+r08,Gemini 4 Neon,high,1,neon,21.8,20,10.0,51.8
+r08,Gemini 4 Neon,high,2,neon,21.8,20,10.0,51.8
+r08,Gemini 4 Neon,high,3,neon,27.3,20,16.7,63.9
+r08,Gemini 4 Neon,medium,1,neon,5.5,20,5.0,30.5
+r08,Gemini 4 Neon,medium,2,neon,10.9,20,15.0,45.9
+r08,Gemini 4 Neon,medium,3,neon,0.0,20,0.0,20.0
+r08,Gemini 4 Neon,xhigh,1,neon,21.8,20,10.0,51.8
+r08,Gemini 4 Neon,xhigh,2,neon,38.2,20,13.3,71.5
+r08,Gemini 4 Neon,xhigh,3,neon,43.6,20,15.0,78.6
+r08,GPT-6.2 Sol,high,1,neon,10.9,20,15.0,45.9
+r08,GPT-6.2 Sol,high,2,neon,27.3,19,10.0,56.3
+r08,GPT-6.2 Sol,high,3,neon,27.3,19,16.7,62.9
+r08,GPT-6.2 Sol,medium,1,neon,27.3,20,13.3,60.6
+r08,GPT-6.2 Sol,medium,2,neon,27.3,19,10.0,56.3
+r08,GPT-6.2 Sol,medium,3,neon,27.3,19,16.7,62.9
+r08,GPT-6.2 Sol,xhigh,1,neon,27.3,19,16.7,62.9
+r08,GPT-6.2 Sol,xhigh,2,neon,27.3,19,16.7,62.9
+r08,GPT-6.2 Sol,xhigh,3,neon,27.3,19,13.3,59.6
+r08,GPT-6.3 Astra,high,1,neon,24.5,19,10.0,53.5
+r08,GPT-6.3 Astra,high,2,neon,27.3,19,13.3,59.6
+r08,GPT-6.3 Astra,high,3,neon,27.3,19,16.7,62.9
+r08,GPT-6.3 Astra,medium,1,neon,27.3,19,16.7,62.9
+r08,GPT-6.3 Astra,medium,2,neon,27.3,19,16.7,62.9
+r08,GPT-6.3 Astra,medium,3,neon,27.3,19,13.3,59.6
+r08,GPT-6.3 Astra,xhigh,1,neon,35.5,19,10.0,64.5
+r08,GPT-6.3 Astra,xhigh,2,neon,27.3,19,13.3,59.6
+r08,GPT-6.3 Astra,xhigh,3,neon,27.3,19,13.3,59.6
+r09,Claude Opus 5.6,high,1,neon,42.0,20,16.0,78.0
+r09,Claude Opus 5.6,high,2,neon,45.0,20,15.0,80.0
+r09,Claude Opus 5.6,high,3,neon,45.0,20,16.7,81.7
+r09,Claude Opus 5.6,medium,1,neon,51.0,20,15.7,86.7
+r09,Claude Opus 5.6,medium,2,neon,48.0,20,13.3,81.3
+r09,Claude Opus 5.6,medium,3,neon,42.0,20,16.0,78.0
+r09,Claude Opus 5.6,xhigh,1,neon,48.0,20,20.0,88.0
+r09,Claude Opus 5.6,xhigh,2,neon,42.0,20,20.0,82.0
+r09,Claude Opus 5.6,xhigh,3,neon,51.0,20,18.6,89.6
+r09,Gemini 4 Neon,high,1,neon,42.0,20,16.0,78.0
+r09,Gemini 4 Neon,high,2,neon,36.0,20,15.0,71.0
+r09,Gemini 4 Neon,high,3,neon,42.0,20,18.0,80.0
+r09,Gemini 4 Neon,medium,1,neon,36.0,20,17.5,73.5
+r09,Gemini 4 Neon,medium,2,neon,30.0,20,16.7,66.7
+r09,Gemini 4 Neon,medium,3,neon,30.0,20,20.0,70.0
+r09,Gemini 4 Neon,xhigh,1,neon,48.0,20,16.7,84.7
+r09,Gemini 4 Neon,xhigh,2,neon,48.0,19,16.7,83.7
+r09,Gemini 4 Neon,xhigh,3,neon,42.0,20,18.0,80.0
+r09,GPT-6.2 Sol,high,1,neon,30.0,19,13.3,62.3
+r09,GPT-6.2 Sol,high,2,neon,42.0,20,14.0,76.0
+r09,GPT-6.2 Sol,high,3,neon,30.0,20,13.3,63.3
+r09,GPT-6.2 Sol,medium,1,neon,36.0,20,15.0,71.0
+r09,GPT-6.2 Sol,medium,2,neon,30.0,20,13.3,63.3
+r09,GPT-6.2 Sol,medium,3,neon,27.0,20,13.3,60.3
+r09,GPT-6.2 Sol,xhigh,1,neon,42.0,20,14.0,76.0
+r09,GPT-6.2 Sol,xhigh,2,neon,30.0,20,13.3,63.3
+r09,GPT-6.2 Sol,xhigh,3,neon,24.0,20,15.0,59.0
+r09,GPT-6.3 Astra,high,1,neon,48.0,20,18.3,86.3
+r09,GPT-6.3 Astra,high,2,neon,42.0,20,18.0,80.0
+r09,GPT-6.3 Astra,high,3,neon,48.0,20,18.3,86.3
+r09,GPT-6.3 Astra,medium,1,neon,42.0,20,18.0,80.0
+r09,GPT-6.3 Astra,medium,2,neon,42.0,20,18.0,80.0
+r09,GPT-6.3 Astra,medium,3,neon,42.0,20,16.0,78.0
+r09,GPT-6.3 Astra,xhigh,1,neon,48.0,20,16.7,84.7
+r09,GPT-6.3 Astra,xhigh,2,neon,42.0,20,16.0,78.0
+r09,GPT-6.3 Astra,xhigh,3,neon,48.0,20,16.7,84.7
+r10,Claude Opus 5.6,high,1,neon,60,20,20,100
+r10,Claude Opus 5.6,high,2,neon,60,20,20,100
+r10,Claude Opus 5.6,high,3,neon,60,20,20,100
+r10,Claude Opus 5.6,medium,1,neon,60,20,20,100
+r10,Claude Opus 5.6,medium,2,neon,60,20,20,100
+r10,Claude Opus 5.6,medium,3,neon,60,20,20,100
+r10,Claude Opus 5.6,xhigh,1,neon,60,20,20,100
+r10,Claude Opus 5.6,xhigh,2,neon,60,20,20,100
+r10,Claude Opus 5.6,xhigh,3,neon,60,20,20,100
+r10,Gemini 4 Neon,high,1,neon,60,20,20,100
+r10,Gemini 4 Neon,high,2,neon,60,20,20,100
+r10,Gemini 4 Neon,high,3,neon,60,20,20,100
+r10,Gemini 4 Neon,medium,1,neon,60,20,20,100
+r10,Gemini 4 Neon,medium,2,neon,60,20,20,100
+r10,Gemini 4 Neon,medium,3,neon,60,20,20,100
+r10,Gemini 4 Neon,xhigh,1,neon,60,20,20,100
+r10,Gemini 4 Neon,xhigh,2,neon,60,19,20,99
+r10,Gemini 4 Neon,xhigh,3,neon,60,20,20,100
+r10,GPT-6.2 Sol,high,1,neon,60,20,20,100
+r10,GPT-6.2 Sol,high,2,neon,60,20,20,100
+r10,GPT-6.2 Sol,high,3,neon,60,20,20,100
+r10,GPT-6.2 Sol,medium,1,neon,60,20,20,100
+r10,GPT-6.2 Sol,medium,2,neon,60,20,20,100
+r10,GPT-6.2 Sol,medium,3,neon,60,20,20,100
+r10,GPT-6.2 Sol,xhigh,1,neon,60,20,20,100
+r10,GPT-6.2 Sol,xhigh,2,neon,60,20,20,100
+r10,GPT-6.2 Sol,xhigh,3,neon,60,20,20,100
+r10,GPT-6.3 Astra,high,1,neon,60,20,20,100
+r10,GPT-6.3 Astra,high,2,neon,60,20,20,100
+r10,GPT-6.3 Astra,high,3,neon,60,20,20,100
+r10,GPT-6.3 Astra,medium,1,neon,60,20,20,100
+r10,GPT-6.3 Astra,medium,2,neon,60,20,20,100
+r10,GPT-6.3 Astra,medium,3,neon,60,20,20,100
+r10,GPT-6.3 Astra,xhigh,1,neon,60,20,20,100
+r10,GPT-6.3 Astra,xhigh,2,neon,60,20,20,100
+r10,GPT-6.3 Astra,xhigh,3,neon,60,20,20,100

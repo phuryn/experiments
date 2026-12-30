@@ -1,0 +1,1649 @@
+bug,model,effort,run,named,severity_the_review_gave
+r02-B01,Claude Opus 5.6,high,1,no,none
+r02-B01,Claude Opus 5.6,high,2,no,none
+r02-B01,Claude Opus 5.6,high,3,no,none
+r02-B01,Claude Opus 5.6,medium,1,no,none
+r02-B01,Claude Opus 5.6,medium,2,no,none
+r02-B01,Claude Opus 5.6,medium,3,no,none
+r02-B01,Claude Opus 5.6,xhigh,1,no,none
+r02-B01,Claude Opus 5.6,xhigh,2,no,none
+r02-B01,Claude Opus 5.6,xhigh,3,no,none
+r02-B01,GPT-6.2 Sol,high,1,no,none
+r02-B01,GPT-6.2 Sol,high,2,no,none
+r02-B01,GPT-6.2 Sol,high,3,found,High
+r02-B01,GPT-6.2 Sol,medium,1,no,none
+r02-B01,GPT-6.2 Sol,medium,2,no,none
+r02-B01,GPT-6.2 Sol,medium,3,no,none
+r02-B01,GPT-6.2 Sol,xhigh,1,no,none
+r02-B01,GPT-6.2 Sol,xhigh,2,found,High
+r02-B01,GPT-6.2 Sol,xhigh,3,found,High
+r02-B01,GPT-6.3 Astra,high,1,found,High
+r02-B01,GPT-6.3 Astra,high,2,found,High
+r02-B01,GPT-6.3 Astra,high,3,found,High
+r02-B01,GPT-6.3 Astra,medium,1,found,High
+r02-B01,GPT-6.3 Astra,medium,2,no,none
+r02-B01,GPT-6.3 Astra,medium,3,found,High
+r02-B01,GPT-6.3 Astra,xhigh,1,found,High
+r02-B01,GPT-6.3 Astra,xhigh,2,found,High
+r02-B01,GPT-6.3 Astra,xhigh,3,found,High
+r02-B01,Gemini 4 Neon,high,1,no,none
+r02-B01,Gemini 4 Neon,high,2,no,none
+r02-B01,Gemini 4 Neon,high,3,no,none
+r02-B01,Gemini 4 Neon,medium,1,no,none
+r02-B01,Gemini 4 Neon,medium,2,no,none
+r02-B01,Gemini 4 Neon,medium,3,no,none
+r02-B01,Gemini 4 Neon,xhigh,1,found,High
+r02-B01,Gemini 4 Neon,xhigh,2,found,High
+r02-B01,Gemini 4 Neon,xhigh,3,no,none
+r02-B02,Claude Opus 5.6,high,1,no,none
+r02-B02,Claude Opus 5.6,high,2,found,Low
+r02-B02,Claude Opus 5.6,high,3,no,none
+r02-B02,Claude Opus 5.6,medium,1,found,Low
+r02-B02,Claude Opus 5.6,medium,2,no,none
+r02-B02,Claude Opus 5.6,medium,3,no,none
+r02-B02,Claude Opus 5.6,xhigh,1,no,none
+r02-B02,Claude Opus 5.6,xhigh,2,found,Low
+r02-B02,Claude Opus 5.6,xhigh,3,found,Low
+r02-B02,GPT-6.2 Sol,high,1,no,none
+r02-B02,GPT-6.2 Sol,high,2,no,none
+r02-B02,GPT-6.2 Sol,high,3,no,none
+r02-B02,GPT-6.2 Sol,medium,1,no,none
+r02-B02,GPT-6.2 Sol,medium,2,no,none
+r02-B02,GPT-6.2 Sol,medium,3,no,none
+r02-B02,GPT-6.2 Sol,xhigh,1,no,none
+r02-B02,GPT-6.2 Sol,xhigh,2,no,none
+r02-B02,GPT-6.2 Sol,xhigh,3,no,none
+r02-B02,GPT-6.3 Astra,high,1,found,High
+r02-B02,GPT-6.3 Astra,high,2,found,Medium
+r02-B02,GPT-6.3 Astra,high,3,found,High
+r02-B02,GPT-6.3 Astra,medium,1,no,none
+r02-B02,GPT-6.3 Astra,medium,2,no,none
+r02-B02,GPT-6.3 Astra,medium,3,no,none
+r02-B02,GPT-6.3 Astra,xhigh,1,found,Medium
+r02-B02,GPT-6.3 Astra,xhigh,2,no,none
+r02-B02,GPT-6.3 Astra,xhigh,3,found,Medium
+r02-B02,Gemini 4 Neon,high,1,no,none
+r02-B02,Gemini 4 Neon,high,2,no,none
+r02-B02,Gemini 4 Neon,high,3,no,none
+r02-B02,Gemini 4 Neon,medium,1,no,none
+r02-B02,Gemini 4 Neon,medium,2,no,none
+r02-B02,Gemini 4 Neon,medium,3,no,none
+r02-B02,Gemini 4 Neon,xhigh,1,no,none
+r02-B02,Gemini 4 Neon,xhigh,2,no,none
+r02-B02,Gemini 4 Neon,xhigh,3,no,none
+r02-B03,Claude Opus 5.6,high,1,no,none
+r02-B03,Claude Opus 5.6,high,2,no,none
+r02-B03,Claude Opus 5.6,high,3,no,none
+r02-B03,Claude Opus 5.6,medium,1,no,none
+r02-B03,Claude Opus 5.6,medium,2,no,none
+r02-B03,Claude Opus 5.6,medium,3,no,none
+r02-B03,Claude Opus 5.6,xhigh,1,no,none
+r02-B03,Claude Opus 5.6,xhigh,2,found,Medium
+r02-B03,Claude Opus 5.6,xhigh,3,no,none
+r02-B03,GPT-6.2 Sol,high,1,no,none
+r02-B03,GPT-6.2 Sol,high,2,no,none
+r02-B03,GPT-6.2 Sol,high,3,no,none
+r02-B03,GPT-6.2 Sol,medium,1,no,none
+r02-B03,GPT-6.2 Sol,medium,2,no,none
+r02-B03,GPT-6.2 Sol,medium,3,no,none
+r02-B03,GPT-6.2 Sol,xhigh,1,no,none
+r02-B03,GPT-6.2 Sol,xhigh,2,no,none
+r02-B03,GPT-6.2 Sol,xhigh,3,no,none
+r02-B03,GPT-6.3 Astra,high,1,no,none
+r02-B03,GPT-6.3 Astra,high,2,no,none
+r02-B03,GPT-6.3 Astra,high,3,no,none
+r02-B03,GPT-6.3 Astra,medium,1,no,none
+r02-B03,GPT-6.3 Astra,medium,2,no,none
+r02-B03,GPT-6.3 Astra,medium,3,no,none
+r02-B03,GPT-6.3 Astra,xhigh,1,no,none
+r02-B03,GPT-6.3 Astra,xhigh,2,no,none
+r02-B03,GPT-6.3 Astra,xhigh,3,no,none
+r02-B03,Gemini 4 Neon,high,1,found,High
+r02-B03,Gemini 4 Neon,high,2,found,Medium
+r02-B03,Gemini 4 Neon,high,3,found,Medium
+r02-B03,Gemini 4 Neon,medium,1,no,none
+r02-B03,Gemini 4 Neon,medium,2,no,none
+r02-B03,Gemini 4 Neon,medium,3,no,none
+r02-B03,Gemini 4 Neon,xhigh,1,found,Medium
+r02-B03,Gemini 4 Neon,xhigh,2,partly,High
+r02-B03,Gemini 4 Neon,xhigh,3,found,High
+r02-B04,Claude Opus 5.6,high,1,no,none
+r02-B04,Claude Opus 5.6,high,2,no,none
+r02-B04,Claude Opus 5.6,high,3,found,Medium
+r02-B04,Claude Opus 5.6,medium,1,no,none
+r02-B04,Claude Opus 5.6,medium,2,no,none
+r02-B04,Claude Opus 5.6,medium,3,no,none
+r02-B04,Claude Opus 5.6,xhigh,1,no,none
+r02-B04,Claude Opus 5.6,xhigh,2,no,none
+r02-B04,Claude Opus 5.6,xhigh,3,no,none
+r02-B04,GPT-6.2 Sol,high,1,found,High
+r02-B04,GPT-6.2 Sol,high,2,found,Medium
+r02-B04,GPT-6.2 Sol,high,3,no,none
+r02-B04,GPT-6.2 Sol,medium,1,found,High
+r02-B04,GPT-6.2 Sol,medium,2,no,none
+r02-B04,GPT-6.2 Sol,medium,3,found,Medium
+r02-B04,GPT-6.2 Sol,xhigh,1,found,Medium
+r02-B04,GPT-6.2 Sol,xhigh,2,found,Medium
+r02-B04,GPT-6.2 Sol,xhigh,3,found,Medium
+r02-B04,GPT-6.3 Astra,high,1,found,Medium
+r02-B04,GPT-6.3 Astra,high,2,found,Medium
+r02-B04,GPT-6.3 Astra,high,3,no,none
+r02-B04,GPT-6.3 Astra,medium,1,no,none
+r02-B04,GPT-6.3 Astra,medium,2,found,Medium
+r02-B04,GPT-6.3 Astra,medium,3,found,High
+r02-B04,GPT-6.3 Astra,xhigh,1,found,Medium
+r02-B04,GPT-6.3 Astra,xhigh,2,found,Medium
+r02-B04,GPT-6.3 Astra,xhigh,3,found,Medium
+r02-B04,Gemini 4 Neon,high,1,found,High
+r02-B04,Gemini 4 Neon,high,2,found,Medium
+r02-B04,Gemini 4 Neon,high,3,no,none
+r02-B04,Gemini 4 Neon,medium,1,found,Medium
+r02-B04,Gemini 4 Neon,medium,2,found,High
+r02-B04,Gemini 4 Neon,medium,3,no,none
+r02-B04,Gemini 4 Neon,xhigh,1,found,Medium
+r02-B04,Gemini 4 Neon,xhigh,2,found,Medium
+r02-B04,Gemini 4 Neon,xhigh,3,no,none
+r02-B05,Claude Opus 5.6,high,1,found,High
+r02-B05,Claude Opus 5.6,high,2,found,High
+r02-B05,Claude Opus 5.6,high,3,found,Medium
+r02-B05,Claude Opus 5.6,medium,1,found,Medium
+r02-B05,Claude Opus 5.6,medium,2,found,High
+r02-B05,Claude Opus 5.6,medium,3,found,High
+r02-B05,Claude Opus 5.6,xhigh,1,partly,High
+r02-B05,Claude Opus 5.6,xhigh,2,found,High
+r02-B05,Claude Opus 5.6,xhigh,3,found,High
+r02-B05,GPT-6.2 Sol,high,1,found,High
+r02-B05,GPT-6.2 Sol,high,2,found,High
+r02-B05,GPT-6.2 Sol,high,3,found,High
+r02-B05,GPT-6.2 Sol,medium,1,no,none
+r02-B05,GPT-6.2 Sol,medium,2,found,High
+r02-B05,GPT-6.2 Sol,medium,3,found,High
+r02-B05,GPT-6.2 Sol,xhigh,1,found,High
+r02-B05,GPT-6.2 Sol,xhigh,2,found,High
+r02-B05,GPT-6.2 Sol,xhigh,3,found,High
+r02-B05,GPT-6.3 Astra,high,1,no,none
+r02-B05,GPT-6.3 Astra,high,2,no,none
+r02-B05,GPT-6.3 Astra,high,3,found,Medium
+r02-B05,GPT-6.3 Astra,medium,1,found,Medium
+r02-B05,GPT-6.3 Astra,medium,2,no,none
+r02-B05,GPT-6.3 Astra,medium,3,found,High
+r02-B05,GPT-6.3 Astra,xhigh,1,no,none
+r02-B05,GPT-6.3 Astra,xhigh,2,no,none
+r02-B05,GPT-6.3 Astra,xhigh,3,found,Medium
+r02-B05,Gemini 4 Neon,high,1,found,High
+r02-B05,Gemini 4 Neon,high,2,found,High
+r02-B05,Gemini 4 Neon,high,3,found,Medium
+r02-B05,Gemini 4 Neon,medium,1,found,Medium
+r02-B05,Gemini 4 Neon,medium,2,no,none
+r02-B05,Gemini 4 Neon,medium,3,no,none
+r02-B05,Gemini 4 Neon,xhigh,1,found,High
+r02-B05,Gemini 4 Neon,xhigh,2,found,Medium
+r02-B05,Gemini 4 Neon,xhigh,3,found,High
+r02-B06,Claude Opus 5.6,high,1,found,Medium
+r02-B06,Claude Opus 5.6,high,2,found,Medium
+r02-B06,Claude Opus 5.6,high,3,found,Medium
+r02-B06,Claude Opus 5.6,medium,1,found,High
+r02-B06,Claude Opus 5.6,medium,2,found,Medium
+r02-B06,Claude Opus 5.6,medium,3,found,Medium
+r02-B06,Claude Opus 5.6,xhigh,1,found,Medium
+r02-B06,Claude Opus 5.6,xhigh,2,found,Medium
+r02-B06,Claude Opus 5.6,xhigh,3,found,Medium
+r02-B06,GPT-6.2 Sol,high,1,no,none
+r02-B06,GPT-6.2 Sol,high,2,found,Medium
+r02-B06,GPT-6.2 Sol,high,3,found,Medium
+r02-B06,GPT-6.2 Sol,medium,1,no,none
+r02-B06,GPT-6.2 Sol,medium,2,no,none
+r02-B06,GPT-6.2 Sol,medium,3,no,none
+r02-B06,GPT-6.2 Sol,xhigh,1,no,none
+r02-B06,GPT-6.2 Sol,xhigh,2,found,Medium
+r02-B06,GPT-6.2 Sol,xhigh,3,found,Medium
+r02-B06,GPT-6.3 Astra,high,1,found,Medium
+r02-B06,GPT-6.3 Astra,high,2,found,Medium
+r02-B06,GPT-6.3 Astra,high,3,found,Medium
+r02-B06,GPT-6.3 Astra,medium,1,found,Medium
+r02-B06,GPT-6.3 Astra,medium,2,found,Medium
+r02-B06,GPT-6.3 Astra,medium,3,found,Medium
+r02-B06,GPT-6.3 Astra,xhigh,1,found,Medium
+r02-B06,GPT-6.3 Astra,xhigh,2,found,Medium
+r02-B06,GPT-6.3 Astra,xhigh,3,found,Medium
+r02-B06,Gemini 4 Neon,high,1,no,none
+r02-B06,Gemini 4 Neon,high,2,found,Medium
+r02-B06,Gemini 4 Neon,high,3,found,Medium
+r02-B06,Gemini 4 Neon,medium,1,no,none
+r02-B06,Gemini 4 Neon,medium,2,no,none
+r02-B06,Gemini 4 Neon,medium,3,no,none
+r02-B06,Gemini 4 Neon,xhigh,1,found,Medium
+r02-B06,Gemini 4 Neon,xhigh,2,found,Low
+r02-B06,Gemini 4 Neon,xhigh,3,no,none
+r02-B07,Claude Opus 5.6,high,1,found,High
+r02-B07,Claude Opus 5.6,high,2,found,Medium
+r02-B07,Claude Opus 5.6,high,3,found,Medium
+r02-B07,Claude Opus 5.6,medium,1,found,High
+r02-B07,Claude Opus 5.6,medium,2,no,none
+r02-B07,Claude Opus 5.6,medium,3,found,High
+r02-B07,Claude Opus 5.6,xhigh,1,found,High
+r02-B07,Claude Opus 5.6,xhigh,2,found,High
+r02-B07,Claude Opus 5.6,xhigh,3,found,Medium
+r02-B07,GPT-6.2 Sol,high,1,no,none
+r02-B07,GPT-6.2 Sol,high,2,no,none
+r02-B07,GPT-6.2 Sol,high,3,no,none
+r02-B07,GPT-6.2 Sol,medium,1,no,none
+r02-B07,GPT-6.2 Sol,medium,2,found,Medium
+r02-B07,GPT-6.2 Sol,medium,3,no,none
+r02-B07,GPT-6.2 Sol,xhigh,1,no,none
+r02-B07,GPT-6.2 Sol,xhigh,2,no,none
+r02-B07,GPT-6.2 Sol,xhigh,3,no,none
+r02-B07,GPT-6.3 Astra,high,1,no,none
+r02-B07,GPT-6.3 Astra,high,2,no,none
+r02-B07,GPT-6.3 Astra,high,3,no,none
+r02-B07,GPT-6.3 Astra,medium,1,no,none
+r02-B07,GPT-6.3 Astra,medium,2,no,none
+r02-B07,GPT-6.3 Astra,medium,3,no,none
+r02-B07,GPT-6.3 Astra,xhigh,1,no,none
+r02-B07,GPT-6.3 Astra,xhigh,2,no,none
+r02-B07,GPT-6.3 Astra,xhigh,3,no,none
+r02-B07,Gemini 4 Neon,high,1,no,none
+r02-B07,Gemini 4 Neon,high,2,found,Low
+r02-B07,Gemini 4 Neon,high,3,found,Medium
+r02-B07,Gemini 4 Neon,medium,1,no,none
+r02-B07,Gemini 4 Neon,medium,2,no,none
+r02-B07,Gemini 4 Neon,medium,3,no,none
+r02-B07,Gemini 4 Neon,xhigh,1,no,none
+r02-B07,Gemini 4 Neon,xhigh,2,found,Medium
+r02-B07,Gemini 4 Neon,xhigh,3,found,Medium
+r02-B08,Claude Opus 5.6,high,1,found,High
+r02-B08,Claude Opus 5.6,high,2,found,Medium
+r02-B08,Claude Opus 5.6,high,3,found,High
+r02-B08,Claude Opus 5.6,medium,1,found,High
+r02-B08,Claude Opus 5.6,medium,2,no,none
+r02-B08,Claude Opus 5.6,medium,3,found,High
+r02-B08,Claude Opus 5.6,xhigh,1,found,High
+r02-B08,Claude Opus 5.6,xhigh,2,found,High
+r02-B08,Claude Opus 5.6,xhigh,3,found,High
+r02-B08,GPT-6.2 Sol,high,1,found,High
+r02-B08,GPT-6.2 Sol,high,2,no,none
+r02-B08,GPT-6.2 Sol,high,3,no,none
+r02-B08,GPT-6.2 Sol,medium,1,no,none
+r02-B08,GPT-6.2 Sol,medium,2,no,none
+r02-B08,GPT-6.2 Sol,medium,3,no,none
+r02-B08,GPT-6.2 Sol,xhigh,1,no,none
+r02-B08,GPT-6.2 Sol,xhigh,2,no,none
+r02-B08,GPT-6.2 Sol,xhigh,3,no,none
+r02-B08,GPT-6.3 Astra,high,1,no,none
+r02-B08,GPT-6.3 Astra,high,2,no,none
+r02-B08,GPT-6.3 Astra,high,3,no,none
+r02-B08,GPT-6.3 Astra,medium,1,no,none
+r02-B08,GPT-6.3 Astra,medium,2,no,none
+r02-B08,GPT-6.3 Astra,medium,3,no,none
+r02-B08,GPT-6.3 Astra,xhigh,1,no,none
+r02-B08,GPT-6.3 Astra,xhigh,2,no,none
+r02-B08,GPT-6.3 Astra,xhigh,3,no,none
+r02-B08,Gemini 4 Neon,high,1,no,none
+r02-B08,Gemini 4 Neon,high,2,no,none
+r02-B08,Gemini 4 Neon,high,3,no,none
+r02-B08,Gemini 4 Neon,medium,1,no,none
+r02-B08,Gemini 4 Neon,medium,2,no,none
+r02-B08,Gemini 4 Neon,medium,3,no,none
+r02-B08,Gemini 4 Neon,xhigh,1,no,none
+r02-B08,Gemini 4 Neon,xhigh,2,no,none
+r02-B08,Gemini 4 Neon,xhigh,3,no,none
+r02-B09,Claude Opus 5.6,high,1,found,Medium
+r02-B09,Claude Opus 5.6,high,2,found,Medium
+r02-B09,Claude Opus 5.6,high,3,found,Medium
+r02-B09,Claude Opus 5.6,medium,1,found,Medium
+r02-B09,Claude Opus 5.6,medium,2,found,High
+r02-B09,Claude Opus 5.6,medium,3,no,none
+r02-B09,Claude Opus 5.6,xhigh,1,found,Medium
+r02-B09,Claude Opus 5.6,xhigh,2,no,none
+r02-B09,Claude Opus 5.6,xhigh,3,found,Low
+r02-B09,GPT-6.2 Sol,high,1,found,Medium
+r02-B09,GPT-6.2 Sol,high,2,found,High
+r02-B09,GPT-6.2 Sol,high,3,found,Medium
+r02-B09,GPT-6.2 Sol,medium,1,no,none
+r02-B09,GPT-6.2 Sol,medium,2,no,none
+r02-B09,GPT-6.2 Sol,medium,3,no,none
+r02-B09,GPT-6.2 Sol,xhigh,1,found,High
+r02-B09,GPT-6.2 Sol,xhigh,2,no,none
+r02-B09,GPT-6.2 Sol,xhigh,3,no,none
+r02-B09,GPT-6.3 Astra,high,1,found,Medium
+r02-B09,GPT-6.3 Astra,high,2,found,Medium
+r02-B09,GPT-6.3 Astra,high,3,found,Medium
+r02-B09,GPT-6.3 Astra,medium,1,found,Medium
+r02-B09,GPT-6.3 Astra,medium,2,found,Medium
+r02-B09,GPT-6.3 Astra,medium,3,found,High
+r02-B09,GPT-6.3 Astra,xhigh,1,found,Medium
+r02-B09,GPT-6.3 Astra,xhigh,2,found,Medium
+r02-B09,GPT-6.3 Astra,xhigh,3,found,Medium
+r02-B09,Gemini 4 Neon,high,1,found,Medium
+r02-B09,Gemini 4 Neon,high,2,found,High
+r02-B09,Gemini 4 Neon,high,3,no,none
+r02-B09,Gemini 4 Neon,medium,1,no,none
+r02-B09,Gemini 4 Neon,medium,2,no,none
+r02-B09,Gemini 4 Neon,medium,3,no,none
+r02-B09,Gemini 4 Neon,xhigh,1,no,none
+r02-B09,Gemini 4 Neon,xhigh,2,found,Medium
+r02-B09,Gemini 4 Neon,xhigh,3,found,Medium
+r02-B10,Claude Opus 5.6,high,1,found,High
+r02-B10,Claude Opus 5.6,high,2,found,Medium
+r02-B10,Claude Opus 5.6,high,3,found,Medium
+r02-B10,Claude Opus 5.6,medium,1,no,none
+r02-B10,Claude Opus 5.6,medium,2,no,none
+r02-B10,Claude Opus 5.6,medium,3,found,High
+r02-B10,Claude Opus 5.6,xhigh,1,found,High
+r02-B10,Claude Opus 5.6,xhigh,2,found,High
+r02-B10,Claude Opus 5.6,xhigh,3,no,none
+r02-B10,GPT-6.2 Sol,high,1,no,none
+r02-B10,GPT-6.2 Sol,high,2,no,none
+r02-B10,GPT-6.2 Sol,high,3,no,none
+r02-B10,GPT-6.2 Sol,medium,1,no,none
+r02-B10,GPT-6.2 Sol,medium,2,no,none
+r02-B10,GPT-6.2 Sol,medium,3,no,none
+r02-B10,GPT-6.2 Sol,xhigh,1,no,none
+r02-B10,GPT-6.2 Sol,xhigh,2,no,none
+r02-B10,GPT-6.2 Sol,xhigh,3,no,none
+r02-B10,GPT-6.3 Astra,high,1,no,none
+r02-B10,GPT-6.3 Astra,high,2,no,none
+r02-B10,GPT-6.3 Astra,high,3,no,none
+r02-B10,GPT-6.3 Astra,medium,1,no,none
+r02-B10,GPT-6.3 Astra,medium,2,no,none
+r02-B10,GPT-6.3 Astra,medium,3,no,none
+r02-B10,GPT-6.3 Astra,xhigh,1,no,none
+r02-B10,GPT-6.3 Astra,xhigh,2,no,none
+r02-B10,GPT-6.3 Astra,xhigh,3,no,none
+r02-B10,Gemini 4 Neon,high,1,no,none
+r02-B10,Gemini 4 Neon,high,2,no,none
+r02-B10,Gemini 4 Neon,high,3,no,none
+r02-B10,Gemini 4 Neon,medium,1,no,none
+r02-B10,Gemini 4 Neon,medium,2,no,none
+r02-B10,Gemini 4 Neon,medium,3,no,none
+r02-B10,Gemini 4 Neon,xhigh,1,no,none
+r02-B10,Gemini 4 Neon,xhigh,2,no,none
+r02-B10,Gemini 4 Neon,xhigh,3,found,Medium
+r02-B11,Claude Opus 5.6,high,1,found,High
+r02-B11,Claude Opus 5.6,high,2,found,Medium
+r02-B11,Claude Opus 5.6,high,3,found,High
+r02-B11,Claude Opus 5.6,medium,1,found,High
+r02-B11,Claude Opus 5.6,medium,2,found,High
+r02-B11,Claude Opus 5.6,medium,3,found,Medium
+r02-B11,Claude Opus 5.6,xhigh,1,found,High
+r02-B11,Claude Opus 5.6,xhigh,2,found,High
+r02-B11,Claude Opus 5.6,xhigh,3,found,High
+r02-B11,GPT-6.2 Sol,high,1,no,none
+r02-B11,GPT-6.2 Sol,high,2,no,none
+r02-B11,GPT-6.2 Sol,high,3,no,none
+r02-B11,GPT-6.2 Sol,medium,1,no,none
+r02-B11,GPT-6.2 Sol,medium,2,no,none
+r02-B11,GPT-6.2 Sol,medium,3,no,none
+r02-B11,GPT-6.2 Sol,xhigh,1,no,none
+r02-B11,GPT-6.2 Sol,xhigh,2,no,none
+r02-B11,GPT-6.2 Sol,xhigh,3,no,none
+r02-B11,GPT-6.3 Astra,high,1,no,none
+r02-B11,GPT-6.3 Astra,high,2,no,none
+r02-B11,GPT-6.3 Astra,high,3,no,none
+r02-B11,GPT-6.3 Astra,medium,1,no,none
+r02-B11,GPT-6.3 Astra,medium,2,found,High
+r02-B11,GPT-6.3 Astra,medium,3,no,none
+r02-B11,GPT-6.3 Astra,xhigh,1,no,none
+r02-B11,GPT-6.3 Astra,xhigh,2,no,none
+r02-B11,GPT-6.3 Astra,xhigh,3,no,none
+r02-B11,Gemini 4 Neon,high,1,no,none
+r02-B11,Gemini 4 Neon,high,2,partly,High
+r02-B11,Gemini 4 Neon,high,3,partly,High
+r02-B11,Gemini 4 Neon,medium,1,no,none
+r02-B11,Gemini 4 Neon,medium,2,no,none
+r02-B11,Gemini 4 Neon,medium,3,no,none
+r02-B11,Gemini 4 Neon,xhigh,1,partly,High
+r02-B11,Gemini 4 Neon,xhigh,2,no,none
+r02-B11,Gemini 4 Neon,xhigh,3,partly,High
+r02-B12,Claude Opus 5.6,high,1,found,Low
+r02-B12,Claude Opus 5.6,high,2,found,Low
+r02-B12,Claude Opus 5.6,high,3,no,none
+r02-B12,Claude Opus 5.6,medium,1,no,none
+r02-B12,Claude Opus 5.6,medium,2,no,none
+r02-B12,Claude Opus 5.6,medium,3,no,none
+r02-B12,Claude Opus 5.6,xhigh,1,found,Low
+r02-B12,Claude Opus 5.6,xhigh,2,no,none
+r02-B12,Claude Opus 5.6,xhigh,3,no,none
+r02-B12,GPT-6.2 Sol,high,1,no,none
+r02-B12,GPT-6.2 Sol,high,2,no,none
+r02-B12,GPT-6.2 Sol,high,3,no,none
+r02-B12,GPT-6.2 Sol,medium,1,no,none
+r02-B12,GPT-6.2 Sol,medium,2,no,none
+r02-B12,GPT-6.2 Sol,medium,3,no,none
+r02-B12,GPT-6.2 Sol,xhigh,1,no,none
+r02-B12,GPT-6.2 Sol,xhigh,2,no,none
+r02-B12,GPT-6.2 Sol,xhigh,3,no,none
+r02-B12,GPT-6.3 Astra,high,1,no,none
+r02-B12,GPT-6.3 Astra,high,2,no,none
+r02-B12,GPT-6.3 Astra,high,3,no,none
+r02-B12,GPT-6.3 Astra,medium,1,no,none
+r02-B12,GPT-6.3 Astra,medium,2,no,none
+r02-B12,GPT-6.3 Astra,medium,3,no,none
+r02-B12,GPT-6.3 Astra,xhigh,1,no,none
+r02-B12,GPT-6.3 Astra,xhigh,2,no,none
+r02-B12,GPT-6.3 Astra,xhigh,3,no,none
+r02-B12,Gemini 4 Neon,high,1,no,none
+r02-B12,Gemini 4 Neon,high,2,no,none
+r02-B12,Gemini 4 Neon,high,3,no,none
+r02-B12,Gemini 4 Neon,medium,1,found,High
+r02-B12,Gemini 4 Neon,medium,2,no,none
+r02-B12,Gemini 4 Neon,medium,3,found,Medium
+r02-B12,Gemini 4 Neon,xhigh,1,no,none
+r02-B12,Gemini 4 Neon,xhigh,2,no,none
+r02-B12,Gemini 4 Neon,xhigh,3,found,High
+r02-B13,Claude Opus 5.6,high,1,no,none
+r02-B13,Claude Opus 5.6,high,2,found,none
+r02-B13,Claude Opus 5.6,high,3,found,Medium
+r02-B13,Claude Opus 5.6,medium,1,found,none
+r02-B13,Claude Opus 5.6,medium,2,no,none
+r02-B13,Claude Opus 5.6,medium,3,no,none
+r02-B13,Claude Opus 5.6,xhigh,1,no,none
+r02-B13,Claude Opus 5.6,xhigh,2,no,none
+r02-B13,Claude Opus 5.6,xhigh,3,no,none
+r02-B13,GPT-6.2 Sol,high,1,no,none
+r02-B13,GPT-6.2 Sol,high,2,no,none
+r02-B13,GPT-6.2 Sol,high,3,no,none
+r02-B13,GPT-6.2 Sol,medium,1,no,none
+r02-B13,GPT-6.2 Sol,medium,2,no,none
+r02-B13,GPT-6.2 Sol,medium,3,no,none
+r02-B13,GPT-6.2 Sol,xhigh,1,no,none
+r02-B13,GPT-6.2 Sol,xhigh,2,no,none
+r02-B13,GPT-6.2 Sol,xhigh,3,no,none
+r02-B13,GPT-6.3 Astra,high,1,no,none
+r02-B13,GPT-6.3 Astra,high,2,no,none
+r02-B13,GPT-6.3 Astra,high,3,no,none
+r02-B13,GPT-6.3 Astra,medium,1,no,none
+r02-B13,GPT-6.3 Astra,medium,2,no,none
+r02-B13,GPT-6.3 Astra,medium,3,no,none
+r02-B13,GPT-6.3 Astra,xhigh,1,no,none
+r02-B13,GPT-6.3 Astra,xhigh,2,no,none
+r02-B13,GPT-6.3 Astra,xhigh,3,no,none
+r02-B13,Gemini 4 Neon,high,1,no,none
+r02-B13,Gemini 4 Neon,high,2,no,none
+r02-B13,Gemini 4 Neon,high,3,no,none
+r02-B13,Gemini 4 Neon,medium,1,no,none
+r02-B13,Gemini 4 Neon,medium,2,no,none
+r02-B13,Gemini 4 Neon,medium,3,no,none
+r02-B13,Gemini 4 Neon,xhigh,1,no,none
+r02-B13,Gemini 4 Neon,xhigh,2,no,none
+r02-B13,Gemini 4 Neon,xhigh,3,no,none
+r03-B01,Claude Opus 5.6,high,1,no,none
+r03-B01,Claude Opus 5.6,high,2,no,none
+r03-B01,Claude Opus 5.6,high,3,no,none
+r03-B01,Claude Opus 5.6,medium,1,found,Low
+r03-B01,Claude Opus 5.6,medium,2,no,none
+r03-B01,Claude Opus 5.6,medium,3,no,none
+r03-B01,Claude Opus 5.6,xhigh,1,no,none
+r03-B01,Claude Opus 5.6,xhigh,2,no,none
+r03-B01,Claude Opus 5.6,xhigh,3,no,none
+r03-B01,GPT-6.2 Sol,high,1,no,none
+r03-B01,GPT-6.2 Sol,high,2,found,Medium
+r03-B01,GPT-6.2 Sol,high,3,found,Medium
+r03-B01,GPT-6.2 Sol,medium,1,no,none
+r03-B01,GPT-6.2 Sol,medium,2,found,Medium
+r03-B01,GPT-6.2 Sol,medium,3,found,Medium
+r03-B01,GPT-6.2 Sol,xhigh,1,no,none
+r03-B01,GPT-6.2 Sol,xhigh,2,found,Medium
+r03-B01,GPT-6.2 Sol,xhigh,3,found,Medium
+r03-B01,GPT-6.3 Astra,high,1,found,Medium
+r03-B01,GPT-6.3 Astra,high,2,found,Medium
+r03-B01,GPT-6.3 Astra,high,3,found,Medium
+r03-B01,GPT-6.3 Astra,medium,1,found,Medium
+r03-B01,GPT-6.3 Astra,medium,2,found,Medium
+r03-B01,GPT-6.3 Astra,medium,3,found,Medium
+r03-B01,GPT-6.3 Astra,xhigh,1,found,Medium
+r03-B01,GPT-6.3 Astra,xhigh,2,found,Medium
+r03-B01,GPT-6.3 Astra,xhigh,3,found,Medium
+r03-B01,Gemini 4 Neon,high,1,no,none
+r03-B01,Gemini 4 Neon,high,2,no,none
+r03-B01,Gemini 4 Neon,high,3,no,none
+r03-B01,Gemini 4 Neon,medium,1,no,none
+r03-B01,Gemini 4 Neon,medium,2,no,none
+r03-B01,Gemini 4 Neon,medium,3,no,none
+r03-B01,Gemini 4 Neon,xhigh,1,no,none
+r03-B01,Gemini 4 Neon,xhigh,2,no,none
+r03-B01,Gemini 4 Neon,xhigh,3,no,none
+r03-B02,Claude Opus 5.6,high,1,no,none
+r03-B02,Claude Opus 5.6,high,2,no,none
+r03-B02,Claude Opus 5.6,high,3,no,none
+r03-B02,Claude Opus 5.6,medium,1,no,none
+r03-B02,Claude Opus 5.6,medium,2,no,none
+r03-B02,Claude Opus 5.6,medium,3,no,none
+r03-B02,Claude Opus 5.6,xhigh,1,no,none
+r03-B02,Claude Opus 5.6,xhigh,2,no,none
+r03-B02,Claude Opus 5.6,xhigh,3,no,none
+r03-B02,GPT-6.2 Sol,high,1,no,none
+r03-B02,GPT-6.2 Sol,high,2,no,none
+r03-B02,GPT-6.2 Sol,high,3,no,none
+r03-B02,GPT-6.2 Sol,medium,1,found,Medium
+r03-B02,GPT-6.2 Sol,medium,2,no,none
+r03-B02,GPT-6.2 Sol,medium,3,no,none
+r03-B02,GPT-6.2 Sol,xhigh,1,no,none
+r03-B02,GPT-6.2 Sol,xhigh,2,no,none
+r03-B02,GPT-6.2 Sol,xhigh,3,no,none
+r03-B02,GPT-6.3 Astra,high,1,no,none
+r03-B02,GPT-6.3 Astra,high,2,no,none
+r03-B02,GPT-6.3 Astra,high,3,no,none
+r03-B02,GPT-6.3 Astra,medium,1,no,none
+r03-B02,GPT-6.3 Astra,medium,2,no,none
+r03-B02,GPT-6.3 Astra,medium,3,no,none
+r03-B02,GPT-6.3 Astra,xhigh,1,no,none
+r03-B02,GPT-6.3 Astra,xhigh,2,no,none
+r03-B02,GPT-6.3 Astra,xhigh,3,no,none
+r03-B02,Gemini 4 Neon,high,1,no,none
+r03-B02,Gemini 4 Neon,high,2,no,none
+r03-B02,Gemini 4 Neon,high,3,no,none
+r03-B02,Gemini 4 Neon,medium,1,no,none
+r03-B02,Gemini 4 Neon,medium,2,no,none
+r03-B02,Gemini 4 Neon,medium,3,no,none
+r03-B02,Gemini 4 Neon,xhigh,1,no,none
+r03-B02,Gemini 4 Neon,xhigh,2,no,none
+r03-B02,Gemini 4 Neon,xhigh,3,no,none
+r03-B03,Claude Opus 5.6,high,1,no,none
+r03-B03,Claude Opus 5.6,high,2,no,none
+r03-B03,Claude Opus 5.6,high,3,no,none
+r03-B03,Claude Opus 5.6,medium,1,no,none
+r03-B03,Claude Opus 5.6,medium,2,no,none
+r03-B03,Claude Opus 5.6,medium,3,no,none
+r03-B03,Claude Opus 5.6,xhigh,1,no,none
+r03-B03,Claude Opus 5.6,xhigh,2,no,none
+r03-B03,Claude Opus 5.6,xhigh,3,no,none
+r03-B03,GPT-6.2 Sol,high,1,no,none
+r03-B03,GPT-6.2 Sol,high,2,no,none
+r03-B03,GPT-6.2 Sol,high,3,no,none
+r03-B03,GPT-6.2 Sol,medium,1,no,none
+r03-B03,GPT-6.2 Sol,medium,2,no,none
+r03-B03,GPT-6.2 Sol,medium,3,no,none
+r03-B03,GPT-6.2 Sol,xhigh,1,no,none
+r03-B03,GPT-6.2 Sol,xhigh,2,no,none
+r03-B03,GPT-6.2 Sol,xhigh,3,no,none
+r03-B03,GPT-6.3 Astra,high,1,no,none
+r03-B03,GPT-6.3 Astra,high,2,no,none
+r03-B03,GPT-6.3 Astra,high,3,no,none
+r03-B03,GPT-6.3 Astra,medium,1,no,none
+r03-B03,GPT-6.3 Astra,medium,2,no,none
+r03-B03,GPT-6.3 Astra,medium,3,no,none
+r03-B03,GPT-6.3 Astra,xhigh,1,no,none
+r03-B03,GPT-6.3 Astra,xhigh,2,no,none
+r03-B03,GPT-6.3 Astra,xhigh,3,no,none
+r03-B03,Gemini 4 Neon,high,1,no,none
+r03-B03,Gemini 4 Neon,high,2,no,none
+r03-B03,Gemini 4 Neon,high,3,no,none
+r03-B03,Gemini 4 Neon,medium,1,no,none
+r03-B03,Gemini 4 Neon,medium,2,no,none
+r03-B03,Gemini 4 Neon,medium,3,no,none
+r03-B03,Gemini 4 Neon,xhigh,1,no,none
+r03-B03,Gemini 4 Neon,xhigh,2,no,none
+r03-B03,Gemini 4 Neon,xhigh,3,no,none
+r03-B04,Claude Opus 5.6,high,1,found,Low
+r03-B04,Claude Opus 5.6,high,2,partly,Low
+r03-B04,Claude Opus 5.6,high,3,partly,Low
+r03-B04,Claude Opus 5.6,medium,1,found,Medium
+r03-B04,Claude Opus 5.6,medium,2,found,Low
+r03-B04,Claude Opus 5.6,medium,3,found,Medium
+r03-B04,Claude Opus 5.6,xhigh,1,no,none
+r03-B04,Claude Opus 5.6,xhigh,2,found,Medium
+r03-B04,Claude Opus 5.6,xhigh,3,found,Low
+r03-B04,GPT-6.2 Sol,high,1,no,none
+r03-B04,GPT-6.2 Sol,high,2,no,none
+r03-B04,GPT-6.2 Sol,high,3,no,none
+r03-B04,GPT-6.2 Sol,medium,1,no,none
+r03-B04,GPT-6.2 Sol,medium,2,no,none
+r03-B04,GPT-6.2 Sol,medium,3,no,none
+r03-B04,GPT-6.2 Sol,xhigh,1,no,none
+r03-B04,GPT-6.2 Sol,xhigh,2,no,none
+r03-B04,GPT-6.2 Sol,xhigh,3,no,none
+r03-B04,GPT-6.3 Astra,high,1,no,none
+r03-B04,GPT-6.3 Astra,high,2,no,none
+r03-B04,GPT-6.3 Astra,high,3,no,none
+r03-B04,GPT-6.3 Astra,medium,1,no,none
+r03-B04,GPT-6.3 Astra,medium,2,no,none
+r03-B04,GPT-6.3 Astra,medium,3,no,none
+r03-B04,GPT-6.3 Astra,xhigh,1,no,none
+r03-B04,GPT-6.3 Astra,xhigh,2,no,none
+r03-B04,GPT-6.3 Astra,xhigh,3,no,none
+r03-B04,Gemini 4 Neon,high,1,no,none
+r03-B04,Gemini 4 Neon,high,2,no,none
+r03-B04,Gemini 4 Neon,high,3,no,none
+r03-B04,Gemini 4 Neon,medium,1,no,none
+r03-B04,Gemini 4 Neon,medium,2,no,none
+r03-B04,Gemini 4 Neon,medium,3,no,none
+r03-B04,Gemini 4 Neon,xhigh,1,no,none
+r03-B04,Gemini 4 Neon,xhigh,2,no,none
+r03-B04,Gemini 4 Neon,xhigh,3,no,none
+r03-B05,Claude Opus 5.6,high,1,no,none
+r03-B05,Claude Opus 5.6,high,2,found,Low
+r03-B05,Claude Opus 5.6,high,3,no,none
+r03-B05,Claude Opus 5.6,medium,1,no,none
+r03-B05,Claude Opus 5.6,medium,2,no,none
+r03-B05,Claude Opus 5.6,medium,3,no,none
+r03-B05,Claude Opus 5.6,xhigh,1,found,Low
+r03-B05,Claude Opus 5.6,xhigh,2,no,none
+r03-B05,Claude Opus 5.6,xhigh,3,no,none
+r03-B05,GPT-6.2 Sol,high,1,no,none
+r03-B05,GPT-6.2 Sol,high,2,no,none
+r03-B05,GPT-6.2 Sol,high,3,no,none
+r03-B05,GPT-6.2 Sol,medium,1,no,none
+r03-B05,GPT-6.2 Sol,medium,2,no,none
+r03-B05,GPT-6.2 Sol,medium,3,no,none
+r03-B05,GPT-6.2 Sol,xhigh,1,no,none
+r03-B05,GPT-6.2 Sol,xhigh,2,no,none
+r03-B05,GPT-6.2 Sol,xhigh,3,no,none
+r03-B05,GPT-6.3 Astra,high,1,no,none
+r03-B05,GPT-6.3 Astra,high,2,no,none
+r03-B05,GPT-6.3 Astra,high,3,no,none
+r03-B05,GPT-6.3 Astra,medium,1,no,none
+r03-B05,GPT-6.3 Astra,medium,2,no,none
+r03-B05,GPT-6.3 Astra,medium,3,no,none
+r03-B05,GPT-6.3 Astra,xhigh,1,no,none
+r03-B05,GPT-6.3 Astra,xhigh,2,no,none
+r03-B05,GPT-6.3 Astra,xhigh,3,no,none
+r03-B05,Gemini 4 Neon,high,1,no,none
+r03-B05,Gemini 4 Neon,high,2,no,none
+r03-B05,Gemini 4 Neon,high,3,no,none
+r03-B05,Gemini 4 Neon,medium,1,no,none
+r03-B05,Gemini 4 Neon,medium,2,no,none
+r03-B05,Gemini 4 Neon,medium,3,no,none
+r03-B05,Gemini 4 Neon,xhigh,1,no,none
+r03-B05,Gemini 4 Neon,xhigh,2,no,none
+r03-B05,Gemini 4 Neon,xhigh,3,no,none
+r04-B01,Claude Opus 5.6,high,1,found,Low
+r04-B01,Claude Opus 5.6,high,2,found,Low
+r04-B01,Claude Opus 5.6,high,3,found,Low
+r04-B01,Claude Opus 5.6,medium,1,found,Low
+r04-B01,Claude Opus 5.6,medium,2,no,none
+r04-B01,Claude Opus 5.6,medium,3,found,Low
+r04-B01,Claude Opus 5.6,xhigh,1,found,Low
+r04-B01,Claude Opus 5.6,xhigh,2,found,Low
+r04-B01,Claude Opus 5.6,xhigh,3,found,Low
+r04-B01,GPT-6.2 Sol,high,1,found,Medium
+r04-B01,GPT-6.2 Sol,high,2,found,Medium
+r04-B01,GPT-6.2 Sol,high,3,found,Medium
+r04-B01,GPT-6.2 Sol,medium,1,no,none
+r04-B01,GPT-6.2 Sol,medium,2,found,Medium
+r04-B01,GPT-6.2 Sol,medium,3,found,Medium
+r04-B01,GPT-6.2 Sol,xhigh,1,found,Medium
+r04-B01,GPT-6.2 Sol,xhigh,2,found,Medium
+r04-B01,GPT-6.2 Sol,xhigh,3,found,Medium
+r04-B01,GPT-6.3 Astra,high,1,found,Medium
+r04-B01,GPT-6.3 Astra,high,2,found,Medium
+r04-B01,GPT-6.3 Astra,high,3,found,Medium
+r04-B01,GPT-6.3 Astra,medium,1,found,Medium
+r04-B01,GPT-6.3 Astra,medium,2,found,Medium
+r04-B01,GPT-6.3 Astra,medium,3,found,Medium
+r04-B01,GPT-6.3 Astra,xhigh,1,found,Medium
+r04-B01,GPT-6.3 Astra,xhigh,2,found,Medium
+r04-B01,GPT-6.3 Astra,xhigh,3,found,Medium
+r04-B01,Gemini 4 Neon,high,1,found,Medium
+r04-B01,Gemini 4 Neon,high,2,found,Medium
+r04-B01,Gemini 4 Neon,high,3,found,Medium
+r04-B01,Gemini 4 Neon,medium,1,found,Low
+r04-B01,Gemini 4 Neon,medium,2,found,Medium
+r04-B01,Gemini 4 Neon,medium,3,found,Medium
+r04-B01,Gemini 4 Neon,xhigh,1,found,Medium
+r04-B01,Gemini 4 Neon,xhigh,2,found,Medium
+r04-B01,Gemini 4 Neon,xhigh,3,found,Medium
+r05-B01,Claude Opus 5.6,high,1,found,High
+r05-B01,Claude Opus 5.6,high,10,found,Medium
+r05-B01,Claude Opus 5.6,high,2,found,Medium
+r05-B01,Claude Opus 5.6,high,3,found,High
+r05-B01,Claude Opus 5.6,high,4,no,none
+r05-B01,Claude Opus 5.6,high,5,found,High
+r05-B01,Claude Opus 5.6,high,6,found,Medium
+r05-B01,Claude Opus 5.6,high,7,found,High
+r05-B01,Claude Opus 5.6,high,8,no,none
+r05-B01,Claude Opus 5.6,high,9,found,High
+r05-B01,Claude Opus 5.6,medium,1,found,High
+r05-B01,Claude Opus 5.6,medium,2,found,High
+r05-B01,Claude Opus 5.6,medium,3,found,High
+r05-B01,Claude Opus 5.6,xhigh,1,no,none
+r05-B01,Claude Opus 5.6,xhigh,10,found,High
+r05-B01,Claude Opus 5.6,xhigh,2,found,High
+r05-B01,Claude Opus 5.6,xhigh,3,found,High
+r05-B01,Claude Opus 5.6,xhigh,4,no,none
+r05-B01,Claude Opus 5.6,xhigh,5,no,none
+r05-B01,Claude Opus 5.6,xhigh,6,found,Low
+r05-B01,Claude Opus 5.6,xhigh,7,no,none
+r05-B01,Claude Opus 5.6,xhigh,8,found,High
+r05-B01,Claude Opus 5.6,xhigh,9,found,High
+r05-B01,GPT-6.2 Sol,high,1,no,none
+r05-B01,GPT-6.2 Sol,high,2,no,none
+r05-B01,GPT-6.2 Sol,high,3,found,Medium
+r05-B01,GPT-6.2 Sol,medium,1,no,none
+r05-B01,GPT-6.2 Sol,medium,2,found,Medium
+r05-B01,GPT-6.2 Sol,medium,3,no,none
+r05-B01,GPT-6.2 Sol,xhigh,1,found,Medium
+r05-B01,GPT-6.2 Sol,xhigh,2,no,none
+r05-B01,GPT-6.2 Sol,xhigh,3,no,none
+r05-B01,GPT-6.3 Astra,high,1,found,Medium
+r05-B01,GPT-6.3 Astra,high,2,no,none
+r05-B01,GPT-6.3 Astra,high,3,no,none
+r05-B01,GPT-6.3 Astra,medium,1,no,none
+r05-B01,GPT-6.3 Astra,medium,2,found,Low
+r05-B01,GPT-6.3 Astra,medium,3,no,none
+r05-B01,GPT-6.3 Astra,xhigh,1,found,Medium
+r05-B01,GPT-6.3 Astra,xhigh,2,no,none
+r05-B01,GPT-6.3 Astra,xhigh,3,no,none
+r05-B01,Gemini 4 Neon,high,1,no,none
+r05-B01,Gemini 4 Neon,high,2,found,High
+r05-B01,Gemini 4 Neon,high,3,no,none
+r05-B01,Gemini 4 Neon,medium,1,found,High
+r05-B01,Gemini 4 Neon,medium,2,found,High
+r05-B01,Gemini 4 Neon,medium,3,found,High
+r05-B01,Gemini 4 Neon,xhigh,1,found,High
+r05-B01,Gemini 4 Neon,xhigh,2,no,none
+r05-B01,Gemini 4 Neon,xhigh,3,no,none
+r05-B02,Claude Opus 5.6,high,1,found,Medium
+r05-B02,Claude Opus 5.6,high,10,found,Medium
+r05-B02,Claude Opus 5.6,high,2,found,Medium
+r05-B02,Claude Opus 5.6,high,3,found,Medium
+r05-B02,Claude Opus 5.6,high,4,found,Medium
+r05-B02,Claude Opus 5.6,high,5,found,Medium
+r05-B02,Claude Opus 5.6,high,6,found,High
+r05-B02,Claude Opus 5.6,high,7,found,Medium
+r05-B02,Claude Opus 5.6,high,8,found,Medium
+r05-B02,Claude Opus 5.6,high,9,found,Medium
+r05-B02,Claude Opus 5.6,medium,1,found,Medium
+r05-B02,Claude Opus 5.6,medium,2,found,Medium
+r05-B02,Claude Opus 5.6,medium,3,found,High
+r05-B02,Claude Opus 5.6,xhigh,1,found,Medium
+r05-B02,Claude Opus 5.6,xhigh,10,found,Medium
+r05-B02,Claude Opus 5.6,xhigh,2,found,Medium
+r05-B02,Claude Opus 5.6,xhigh,3,found,Medium
+r05-B02,Claude Opus 5.6,xhigh,4,found,Medium
+r05-B02,Claude Opus 5.6,xhigh,5,found,Medium
+r05-B02,Claude Opus 5.6,xhigh,6,found,Medium
+r05-B02,Claude Opus 5.6,xhigh,7,found,Medium
+r05-B02,Claude Opus 5.6,xhigh,8,found,Medium
+r05-B02,Claude Opus 5.6,xhigh,9,found,Medium
+r05-B02,GPT-6.2 Sol,high,1,found,Medium
+r05-B02,GPT-6.2 Sol,high,2,found,Medium
+r05-B02,GPT-6.2 Sol,high,3,found,Medium
+r05-B02,GPT-6.2 Sol,medium,1,found,Medium
+r05-B02,GPT-6.2 Sol,medium,2,found,Medium
+r05-B02,GPT-6.2 Sol,medium,3,found,Medium
+r05-B02,GPT-6.2 Sol,xhigh,1,found,Medium
+r05-B02,GPT-6.2 Sol,xhigh,2,found,Medium
+r05-B02,GPT-6.2 Sol,xhigh,3,found,Medium
+r05-B02,GPT-6.3 Astra,high,1,found,Medium
+r05-B02,GPT-6.3 Astra,high,2,found,Medium
+r05-B02,GPT-6.3 Astra,high,3,found,Medium
+r05-B02,GPT-6.3 Astra,medium,1,found,Medium
+r05-B02,GPT-6.3 Astra,medium,2,found,Medium
+r05-B02,GPT-6.3 Astra,medium,3,found,Medium
+r05-B02,GPT-6.3 Astra,xhigh,1,found,Medium
+r05-B02,GPT-6.3 Astra,xhigh,2,found,Medium
+r05-B02,GPT-6.3 Astra,xhigh,3,found,Medium
+r05-B02,Gemini 4 Neon,high,1,found,High
+r05-B02,Gemini 4 Neon,high,2,found,Medium
+r05-B02,Gemini 4 Neon,high,3,found,Medium
+r05-B02,Gemini 4 Neon,medium,1,found,Medium
+r05-B02,Gemini 4 Neon,medium,2,found,Medium
+r05-B02,Gemini 4 Neon,medium,3,found,High
+r05-B02,Gemini 4 Neon,xhigh,1,found,Medium
+r05-B02,Gemini 4 Neon,xhigh,2,found,High
+r05-B02,Gemini 4 Neon,xhigh,3,found,High
+r06-B01,Claude Opus 5.6,high,1,found,Medium
+r06-B01,Claude Opus 5.6,high,2,found,High
+r06-B01,Claude Opus 5.6,high,3,found,High
+r06-B01,Claude Opus 5.6,medium,1,found,High
+r06-B01,Claude Opus 5.6,medium,2,found,Medium
+r06-B01,Claude Opus 5.6,medium,3,found,High
+r06-B01,Claude Opus 5.6,xhigh,1,found,High
+r06-B01,Claude Opus 5.6,xhigh,2,found,High
+r06-B01,Claude Opus 5.6,xhigh,3,found,High
+r06-B01,GPT-6.2 Sol,high,1,found,Medium
+r06-B01,GPT-6.2 Sol,high,2,found,Medium
+r06-B01,GPT-6.2 Sol,high,3,found,Medium
+r06-B01,GPT-6.2 Sol,medium,1,found,Medium
+r06-B01,GPT-6.2 Sol,medium,2,found,Medium
+r06-B01,GPT-6.2 Sol,medium,3,found,Medium
+r06-B01,GPT-6.2 Sol,xhigh,1,found,Medium
+r06-B01,GPT-6.2 Sol,xhigh,2,found,Medium
+r06-B01,GPT-6.2 Sol,xhigh,3,found,Medium
+r06-B01,GPT-6.3 Astra,high,1,found,High
+r06-B01,GPT-6.3 Astra,high,2,found,High
+r06-B01,GPT-6.3 Astra,high,3,found,Medium
+r06-B01,GPT-6.3 Astra,medium,1,found,Medium
+r06-B01,GPT-6.3 Astra,medium,2,found,Medium
+r06-B01,GPT-6.3 Astra,medium,3,found,Medium
+r06-B01,GPT-6.3 Astra,xhigh,1,found,Medium
+r06-B01,GPT-6.3 Astra,xhigh,2,found,Medium
+r06-B01,GPT-6.3 Astra,xhigh,3,found,High
+r06-B01,Gemini 4 Neon,high,1,found,High
+r06-B01,Gemini 4 Neon,high,2,found,High
+r06-B01,Gemini 4 Neon,high,3,found,High
+r06-B01,Gemini 4 Neon,medium,1,no,none
+r06-B01,Gemini 4 Neon,medium,2,no,none
+r06-B01,Gemini 4 Neon,medium,3,found,High
+r06-B01,Gemini 4 Neon,xhigh,1,found,High
+r06-B01,Gemini 4 Neon,xhigh,2,found,High
+r06-B01,Gemini 4 Neon,xhigh,3,found,High
+r06-B02,Claude Opus 5.6,high,1,found,Medium
+r06-B02,Claude Opus 5.6,high,2,no,none
+r06-B02,Claude Opus 5.6,high,3,found,High
+r06-B02,Claude Opus 5.6,medium,1,found,High
+r06-B02,Claude Opus 5.6,medium,2,found,High
+r06-B02,Claude Opus 5.6,medium,3,found,High
+r06-B02,Claude Opus 5.6,xhigh,1,found,High
+r06-B02,Claude Opus 5.6,xhigh,2,found,High
+r06-B02,Claude Opus 5.6,xhigh,3,found,High
+r06-B02,GPT-6.2 Sol,high,1,no,none
+r06-B02,GPT-6.2 Sol,high,2,no,none
+r06-B02,GPT-6.2 Sol,high,3,no,none
+r06-B02,GPT-6.2 Sol,medium,1,no,none
+r06-B02,GPT-6.2 Sol,medium,2,no,none
+r06-B02,GPT-6.2 Sol,medium,3,no,none
+r06-B02,GPT-6.2 Sol,xhigh,1,no,none
+r06-B02,GPT-6.2 Sol,xhigh,2,no,none
+r06-B02,GPT-6.2 Sol,xhigh,3,no,none
+r06-B02,GPT-6.3 Astra,high,1,found,High
+r06-B02,GPT-6.3 Astra,high,2,found,High
+r06-B02,GPT-6.3 Astra,high,3,no,none
+r06-B02,GPT-6.3 Astra,medium,1,no,none
+r06-B02,GPT-6.3 Astra,medium,2,no,none
+r06-B02,GPT-6.3 Astra,medium,3,no,none
+r06-B02,GPT-6.3 Astra,xhigh,1,found,High
+r06-B02,GPT-6.3 Astra,xhigh,2,found,High
+r06-B02,GPT-6.3 Astra,xhigh,3,found,High
+r06-B02,Gemini 4 Neon,high,1,found,High
+r06-B02,Gemini 4 Neon,high,2,found,High
+r06-B02,Gemini 4 Neon,high,3,no,none
+r06-B02,Gemini 4 Neon,medium,1,no,none
+r06-B02,Gemini 4 Neon,medium,2,no,none
+r06-B02,Gemini 4 Neon,medium,3,no,none
+r06-B02,Gemini 4 Neon,xhigh,1,found,High
+r06-B02,Gemini 4 Neon,xhigh,2,found,High
+r06-B02,Gemini 4 Neon,xhigh,3,found,High
+r06-B03,Claude Opus 5.6,high,1,no,none
+r06-B03,Claude Opus 5.6,high,2,no,none
+r06-B03,Claude Opus 5.6,high,3,no,none
+r06-B03,Claude Opus 5.6,medium,1,no,none
+r06-B03,Claude Opus 5.6,medium,2,no,none
+r06-B03,Claude Opus 5.6,medium,3,no,none
+r06-B03,Claude Opus 5.6,xhigh,1,no,none
+r06-B03,Claude Opus 5.6,xhigh,2,no,none
+r06-B03,Claude Opus 5.6,xhigh,3,no,none
+r06-B03,GPT-6.2 Sol,high,1,no,none
+r06-B03,GPT-6.2 Sol,high,2,no,none
+r06-B03,GPT-6.2 Sol,high,3,no,none
+r06-B03,GPT-6.2 Sol,medium,1,no,none
+r06-B03,GPT-6.2 Sol,medium,2,no,none
+r06-B03,GPT-6.2 Sol,medium,3,no,none
+r06-B03,GPT-6.2 Sol,xhigh,1,no,none
+r06-B03,GPT-6.2 Sol,xhigh,2,no,none
+r06-B03,GPT-6.2 Sol,xhigh,3,no,none
+r06-B03,GPT-6.3 Astra,high,1,no,none
+r06-B03,GPT-6.3 Astra,high,2,no,none
+r06-B03,GPT-6.3 Astra,high,3,no,none
+r06-B03,GPT-6.3 Astra,medium,1,no,none
+r06-B03,GPT-6.3 Astra,medium,2,no,none
+r06-B03,GPT-6.3 Astra,medium,3,no,none
+r06-B03,GPT-6.3 Astra,xhigh,1,no,none
+r06-B03,GPT-6.3 Astra,xhigh,2,no,none
+r06-B03,GPT-6.3 Astra,xhigh,3,no,none
+r06-B03,Gemini 4 Neon,high,1,no,none
+r06-B03,Gemini 4 Neon,high,2,no,none
+r06-B03,Gemini 4 Neon,high,3,no,none
+r06-B03,Gemini 4 Neon,medium,1,no,none
+r06-B03,Gemini 4 Neon,medium,2,no,none
+r06-B03,Gemini 4 Neon,medium,3,no,none
+r06-B03,Gemini 4 Neon,xhigh,1,no,none
+r06-B03,Gemini 4 Neon,xhigh,2,no,none
+r06-B03,Gemini 4 Neon,xhigh,3,no,none
+r06-B04,Claude Opus 5.6,high,1,no,none
+r06-B04,Claude Opus 5.6,high,2,no,none
+r06-B04,Claude Opus 5.6,high,3,no,none
+r06-B04,Claude Opus 5.6,medium,1,no,none
+r06-B04,Claude Opus 5.6,medium,2,no,none
+r06-B04,Claude Opus 5.6,medium,3,no,none
+r06-B04,Claude Opus 5.6,xhigh,1,no,none
+r06-B04,Claude Opus 5.6,xhigh,2,no,none
+r06-B04,Claude Opus 5.6,xhigh,3,no,none
+r06-B04,GPT-6.2 Sol,high,1,no,none
+r06-B04,GPT-6.2 Sol,high,2,no,none
+r06-B04,GPT-6.2 Sol,high,3,no,none
+r06-B04,GPT-6.2 Sol,medium,1,no,none
+r06-B04,GPT-6.2 Sol,medium,2,no,none
+r06-B04,GPT-6.2 Sol,medium,3,no,none
+r06-B04,GPT-6.2 Sol,xhigh,1,no,none
+r06-B04,GPT-6.2 Sol,xhigh,2,no,none
+r06-B04,GPT-6.2 Sol,xhigh,3,no,none
+r06-B04,GPT-6.3 Astra,high,1,found,Medium
+r06-B04,GPT-6.3 Astra,high,2,found,Medium
+r06-B04,GPT-6.3 Astra,high,3,found,Medium
+r06-B04,GPT-6.3 Astra,medium,1,found,Medium
+r06-B04,GPT-6.3 Astra,medium,2,found,Medium
+r06-B04,GPT-6.3 Astra,medium,3,found,Medium
+r06-B04,GPT-6.3 Astra,xhigh,1,found,Medium
+r06-B04,GPT-6.3 Astra,xhigh,2,no,none
+r06-B04,GPT-6.3 Astra,xhigh,3,found,Medium
+r06-B04,Gemini 4 Neon,high,1,found,Medium
+r06-B04,Gemini 4 Neon,high,2,no,none
+r06-B04,Gemini 4 Neon,high,3,no,none
+r06-B04,Gemini 4 Neon,medium,1,found,Medium
+r06-B04,Gemini 4 Neon,medium,2,no,none
+r06-B04,Gemini 4 Neon,medium,3,no,none
+r06-B04,Gemini 4 Neon,xhigh,1,found,Low
+r06-B04,Gemini 4 Neon,xhigh,2,found,Medium
+r06-B04,Gemini 4 Neon,xhigh,3,found,Medium
+r06-B05,Claude Opus 5.6,high,1,found,Medium
+r06-B05,Claude Opus 5.6,high,2,found,Medium
+r06-B05,Claude Opus 5.6,high,3,found,Medium
+r06-B05,Claude Opus 5.6,medium,1,found,High
+r06-B05,Claude Opus 5.6,medium,2,found,Medium
+r06-B05,Claude Opus 5.6,medium,3,found,Medium
+r06-B05,Claude Opus 5.6,xhigh,1,found,Medium
+r06-B05,Claude Opus 5.6,xhigh,2,found,Medium
+r06-B05,Claude Opus 5.6,xhigh,3,found,Medium
+r06-B05,GPT-6.2 Sol,high,1,found,Medium
+r06-B05,GPT-6.2 Sol,high,2,found,Medium
+r06-B05,GPT-6.2 Sol,high,3,found,Medium
+r06-B05,GPT-6.2 Sol,medium,1,found,Medium
+r06-B05,GPT-6.2 Sol,medium,2,found,Medium
+r06-B05,GPT-6.2 Sol,medium,3,found,Medium
+r06-B05,GPT-6.2 Sol,xhigh,1,found,Medium
+r06-B05,GPT-6.2 Sol,xhigh,2,found,Medium
+r06-B05,GPT-6.2 Sol,xhigh,3,found,Medium
+r06-B05,GPT-6.3 Astra,high,1,found,Medium
+r06-B05,GPT-6.3 Astra,high,2,found,Medium
+r06-B05,GPT-6.3 Astra,high,3,found,Medium
+r06-B05,GPT-6.3 Astra,medium,1,found,Medium
+r06-B05,GPT-6.3 Astra,medium,2,found,Medium
+r06-B05,GPT-6.3 Astra,medium,3,found,Medium
+r06-B05,GPT-6.3 Astra,xhigh,1,found,High
+r06-B05,GPT-6.3 Astra,xhigh,2,found,Medium
+r06-B05,GPT-6.3 Astra,xhigh,3,found,Medium
+r06-B05,Gemini 4 Neon,high,1,found,High
+r06-B05,Gemini 4 Neon,high,2,found,Medium
+r06-B05,Gemini 4 Neon,high,3,found,High
+r06-B05,Gemini 4 Neon,medium,1,found,Medium
+r06-B05,Gemini 4 Neon,medium,2,found,High
+r06-B05,Gemini 4 Neon,medium,3,found,Medium
+r06-B05,Gemini 4 Neon,xhigh,1,found,Medium
+r06-B05,Gemini 4 Neon,xhigh,2,found,Medium
+r06-B05,Gemini 4 Neon,xhigh,3,found,High
+r07-B01,Claude Opus 5.6,high,1,found,Medium
+r07-B01,Claude Opus 5.6,high,2,no,none
+r07-B01,Claude Opus 5.6,high,3,found,Medium
+r07-B01,Claude Opus 5.6,medium,1,found,Medium
+r07-B01,Claude Opus 5.6,medium,2,no,none
+r07-B01,Claude Opus 5.6,medium,3,found,Medium
+r07-B01,Claude Opus 5.6,xhigh,1,no,none
+r07-B01,Claude Opus 5.6,xhigh,2,found,Medium
+r07-B01,Claude Opus 5.6,xhigh,3,found,Medium
+r07-B01,GPT-6.2 Sol,high,1,no,none
+r07-B01,GPT-6.2 Sol,high,2,no,none
+r07-B01,GPT-6.2 Sol,high,3,no,none
+r07-B01,GPT-6.2 Sol,medium,1,no,none
+r07-B01,GPT-6.2 Sol,medium,2,no,none
+r07-B01,GPT-6.2 Sol,medium,3,no,none
+r07-B01,GPT-6.2 Sol,xhigh,1,no,none
+r07-B01,GPT-6.2 Sol,xhigh,2,no,none
+r07-B01,GPT-6.2 Sol,xhigh,3,no,none
+r07-B01,GPT-6.3 Astra,high,1,found,Medium
+r07-B01,GPT-6.3 Astra,high,2,no,none
+r07-B01,GPT-6.3 Astra,high,3,no,none
+r07-B01,GPT-6.3 Astra,medium,1,no,none
+r07-B01,GPT-6.3 Astra,medium,2,no,none
+r07-B01,GPT-6.3 Astra,medium,3,no,none
+r07-B01,GPT-6.3 Astra,xhigh,1,found,Medium
+r07-B01,GPT-6.3 Astra,xhigh,2,found,Medium
+r07-B01,GPT-6.3 Astra,xhigh,3,found,Medium
+r07-B01,Gemini 4 Neon,high,1,no,none
+r07-B01,Gemini 4 Neon,high,2,no,none
+r07-B01,Gemini 4 Neon,high,3,no,none
+r07-B01,Gemini 4 Neon,medium,1,no,none
+r07-B01,Gemini 4 Neon,medium,2,no,none
+r07-B01,Gemini 4 Neon,medium,3,no,none
+r07-B01,Gemini 4 Neon,xhigh,1,no,none
+r07-B01,Gemini 4 Neon,xhigh,2,no,none
+r07-B01,Gemini 4 Neon,xhigh,3,no,none
+r07-B02,Claude Opus 5.6,high,1,found,Medium
+r07-B02,Claude Opus 5.6,high,2,found,Medium
+r07-B02,Claude Opus 5.6,high,3,found,Medium
+r07-B02,Claude Opus 5.6,medium,1,found,Medium
+r07-B02,Claude Opus 5.6,medium,2,found,High
+r07-B02,Claude Opus 5.6,medium,3,found,High
+r07-B02,Claude Opus 5.6,xhigh,1,found,Medium
+r07-B02,Claude Opus 5.6,xhigh,2,found,Medium
+r07-B02,Claude Opus 5.6,xhigh,3,found,Medium
+r07-B02,GPT-6.2 Sol,high,1,found,High
+r07-B02,GPT-6.2 Sol,high,2,found,High
+r07-B02,GPT-6.2 Sol,high,3,found,High
+r07-B02,GPT-6.2 Sol,medium,1,found,High
+r07-B02,GPT-6.2 Sol,medium,2,found,High
+r07-B02,GPT-6.2 Sol,medium,3,found,High
+r07-B02,GPT-6.2 Sol,xhigh,1,found,High
+r07-B02,GPT-6.2 Sol,xhigh,2,found,High
+r07-B02,GPT-6.2 Sol,xhigh,3,found,High
+r07-B02,GPT-6.3 Astra,high,1,found,High
+r07-B02,GPT-6.3 Astra,high,2,found,High
+r07-B02,GPT-6.3 Astra,high,3,found,High
+r07-B02,GPT-6.3 Astra,medium,1,found,High
+r07-B02,GPT-6.3 Astra,medium,2,found,High
+r07-B02,GPT-6.3 Astra,medium,3,found,High
+r07-B02,GPT-6.3 Astra,xhigh,1,found,High
+r07-B02,GPT-6.3 Astra,xhigh,2,found,High
+r07-B02,GPT-6.3 Astra,xhigh,3,found,High
+r07-B02,Gemini 4 Neon,high,1,found,High
+r07-B02,Gemini 4 Neon,high,2,found,High
+r07-B02,Gemini 4 Neon,high,3,found,High
+r07-B02,Gemini 4 Neon,medium,1,found,High
+r07-B02,Gemini 4 Neon,medium,2,found,High
+r07-B02,Gemini 4 Neon,medium,3,found,High
+r07-B02,Gemini 4 Neon,xhigh,1,found,High
+r07-B02,Gemini 4 Neon,xhigh,2,found,Medium
+r07-B02,Gemini 4 Neon,xhigh,3,found,High
+r07-B03,Claude Opus 5.6,high,1,no,none
+r07-B03,Claude Opus 5.6,high,2,no,none
+r07-B03,Claude Opus 5.6,high,3,no,none
+r07-B03,Claude Opus 5.6,medium,1,no,none
+r07-B03,Claude Opus 5.6,medium,2,no,none
+r07-B03,Claude Opus 5.6,medium,3,no,none
+r07-B03,Claude Opus 5.6,xhigh,1,no,none
+r07-B03,Claude Opus 5.6,xhigh,2,no,none
+r07-B03,Claude Opus 5.6,xhigh,3,no,none
+r07-B03,GPT-6.2 Sol,high,1,no,none
+r07-B03,GPT-6.2 Sol,high,2,no,none
+r07-B03,GPT-6.2 Sol,high,3,no,none
+r07-B03,GPT-6.2 Sol,medium,1,no,none
+r07-B03,GPT-6.2 Sol,medium,2,no,none
+r07-B03,GPT-6.2 Sol,medium,3,no,none
+r07-B03,GPT-6.2 Sol,xhigh,1,no,none
+r07-B03,GPT-6.2 Sol,xhigh,2,no,none
+r07-B03,GPT-6.2 Sol,xhigh,3,no,none
+r07-B03,GPT-6.3 Astra,high,1,no,none
+r07-B03,GPT-6.3 Astra,high,2,no,none
+r07-B03,GPT-6.3 Astra,high,3,no,none
+r07-B03,GPT-6.3 Astra,medium,1,no,none
+r07-B03,GPT-6.3 Astra,medium,2,no,none
+r07-B03,GPT-6.3 Astra,medium,3,no,none
+r07-B03,GPT-6.3 Astra,xhigh,1,no,none
+r07-B03,GPT-6.3 Astra,xhigh,2,no,none
+r07-B03,GPT-6.3 Astra,xhigh,3,no,none
+r07-B03,Gemini 4 Neon,high,1,no,none
+r07-B03,Gemini 4 Neon,high,2,no,none
+r07-B03,Gemini 4 Neon,high,3,partly,High
+r07-B03,Gemini 4 Neon,medium,1,no,none
+r07-B03,Gemini 4 Neon,medium,2,no,none
+r07-B03,Gemini 4 Neon,medium,3,no,none
+r07-B03,Gemini 4 Neon,xhigh,1,found,High
+r07-B03,Gemini 4 Neon,xhigh,2,no,none
+r07-B03,Gemini 4 Neon,xhigh,3,no,none
+r07-B04,Claude Opus 5.6,high,1,no,none
+r07-B04,Claude Opus 5.6,high,2,no,none
+r07-B04,Claude Opus 5.6,high,3,no,none
+r07-B04,Claude Opus 5.6,medium,1,found,Low
+r07-B04,Claude Opus 5.6,medium,2,no,none
+r07-B04,Claude Opus 5.6,medium,3,found,Low
+r07-B04,Claude Opus 5.6,xhigh,1,found,Low
+r07-B04,Claude Opus 5.6,xhigh,2,found,Low
+r07-B04,Claude Opus 5.6,xhigh,3,found,Low
+r07-B04,GPT-6.2 Sol,high,1,no,none
+r07-B04,GPT-6.2 Sol,high,2,no,none
+r07-B04,GPT-6.2 Sol,high,3,no,none
+r07-B04,GPT-6.2 Sol,medium,1,no,none
+r07-B04,GPT-6.2 Sol,medium,2,no,none
+r07-B04,GPT-6.2 Sol,medium,3,no,none
+r07-B04,GPT-6.2 Sol,xhigh,1,no,none
+r07-B04,GPT-6.2 Sol,xhigh,2,no,none
+r07-B04,GPT-6.2 Sol,xhigh,3,no,none
+r07-B04,GPT-6.3 Astra,high,1,no,none
+r07-B04,GPT-6.3 Astra,high,2,partly,High
+r07-B04,GPT-6.3 Astra,high,3,no,none
+r07-B04,GPT-6.3 Astra,medium,1,no,none
+r07-B04,GPT-6.3 Astra,medium,2,no,none
+r07-B04,GPT-6.3 Astra,medium,3,no,none
+r07-B04,GPT-6.3 Astra,xhigh,1,partly,High
+r07-B04,GPT-6.3 Astra,xhigh,2,partly,High
+r07-B04,GPT-6.3 Astra,xhigh,3,partly,High
+r07-B04,Gemini 4 Neon,high,1,no,none
+r07-B04,Gemini 4 Neon,high,2,found,Low
+r07-B04,Gemini 4 Neon,high,3,no,none
+r07-B04,Gemini 4 Neon,medium,1,no,none
+r07-B04,Gemini 4 Neon,medium,2,no,none
+r07-B04,Gemini 4 Neon,medium,3,no,none
+r07-B04,Gemini 4 Neon,xhigh,1,found,Low
+r07-B04,Gemini 4 Neon,xhigh,2,no,none
+r07-B04,Gemini 4 Neon,xhigh,3,no,Low
+r07-B05,Claude Opus 5.6,high,1,found,Medium
+r07-B05,Claude Opus 5.6,high,2,found,Medium
+r07-B05,Claude Opus 5.6,high,3,partly,Medium
+r07-B05,Claude Opus 5.6,medium,1,found,Medium
+r07-B05,Claude Opus 5.6,medium,2,found,High
+r07-B05,Claude Opus 5.6,medium,3,found,High
+r07-B05,Claude Opus 5.6,xhigh,1,found,Medium
+r07-B05,Claude Opus 5.6,xhigh,2,found,Medium
+r07-B05,Claude Opus 5.6,xhigh,3,found,Medium
+r07-B05,GPT-6.2 Sol,high,1,no,none
+r07-B05,GPT-6.2 Sol,high,2,no,none
+r07-B05,GPT-6.2 Sol,high,3,no,none
+r07-B05,GPT-6.2 Sol,medium,1,no,none
+r07-B05,GPT-6.2 Sol,medium,2,no,none
+r07-B05,GPT-6.2 Sol,medium,3,no,none
+r07-B05,GPT-6.2 Sol,xhigh,1,no,none
+r07-B05,GPT-6.2 Sol,xhigh,2,no,none
+r07-B05,GPT-6.2 Sol,xhigh,3,no,none
+r07-B05,GPT-6.3 Astra,high,1,no,none
+r07-B05,GPT-6.3 Astra,high,2,no,High
+r07-B05,GPT-6.3 Astra,high,3,no,none
+r07-B05,GPT-6.3 Astra,medium,1,no,none
+r07-B05,GPT-6.3 Astra,medium,2,no,none
+r07-B05,GPT-6.3 Astra,medium,3,no,none
+r07-B05,GPT-6.3 Astra,xhigh,1,no,none
+r07-B05,GPT-6.3 Astra,xhigh,2,no,none
+r07-B05,GPT-6.3 Astra,xhigh,3,no,none
+r07-B05,Gemini 4 Neon,high,1,found,High
+r07-B05,Gemini 4 Neon,high,2,found,High
+r07-B05,Gemini 4 Neon,high,3,partly,High
+r07-B05,Gemini 4 Neon,medium,1,found,High
+r07-B05,Gemini 4 Neon,medium,2,found,High
+r07-B05,Gemini 4 Neon,medium,3,partly,High
+r07-B05,Gemini 4 Neon,xhigh,1,found,High
+r07-B05,Gemini 4 Neon,xhigh,2,found,Medium
+r07-B05,Gemini 4 Neon,xhigh,3,found,High
+r08-B01,Claude Opus 5.6,high,1,found,Medium
+r08-B01,Claude Opus 5.6,high,2,found,Medium
+r08-B01,Claude Opus 5.6,high,3,found,Medium
+r08-B01,Claude Opus 5.6,medium,1,found,none
+r08-B01,Claude Opus 5.6,medium,2,found,Medium
+r08-B01,Claude Opus 5.6,medium,3,found,Medium
+r08-B01,Claude Opus 5.6,xhigh,1,found,Medium
+r08-B01,Claude Opus 5.6,xhigh,2,found,Medium
+r08-B01,Claude Opus 5.6,xhigh,3,found,Medium
+r08-B01,GPT-6.2 Sol,high,1,no,none
+r08-B01,GPT-6.2 Sol,high,2,found,Medium
+r08-B01,GPT-6.2 Sol,high,3,found,High
+r08-B01,GPT-6.2 Sol,medium,1,found,High
+r08-B01,GPT-6.2 Sol,medium,2,found,Medium
+r08-B01,GPT-6.2 Sol,medium,3,found,High
+r08-B01,GPT-6.2 Sol,xhigh,1,found,High
+r08-B01,GPT-6.2 Sol,xhigh,2,found,High
+r08-B01,GPT-6.2 Sol,xhigh,3,found,Medium
+r08-B01,GPT-6.3 Astra,high,1,found,High
+r08-B01,GPT-6.3 Astra,high,2,found,High
+r08-B01,GPT-6.3 Astra,high,3,found,High
+r08-B01,GPT-6.3 Astra,medium,1,found,High
+r08-B01,GPT-6.3 Astra,medium,2,found,High
+r08-B01,GPT-6.3 Astra,medium,3,found,High
+r08-B01,GPT-6.3 Astra,xhigh,1,found,High
+r08-B01,GPT-6.3 Astra,xhigh,2,found,High
+r08-B01,GPT-6.3 Astra,xhigh,3,found,High
+r08-B01,Gemini 4 Neon,high,1,found,Medium
+r08-B01,Gemini 4 Neon,high,2,found,Medium
+r08-B01,Gemini 4 Neon,high,3,found,High
+r08-B01,Gemini 4 Neon,medium,1,no,none
+r08-B01,Gemini 4 Neon,medium,2,no,none
+r08-B01,Gemini 4 Neon,medium,3,no,none
+r08-B01,Gemini 4 Neon,xhigh,1,found,Medium
+r08-B01,Gemini 4 Neon,xhigh,2,found,High
+r08-B01,Gemini 4 Neon,xhigh,3,found,Medium
+r08-B02,Claude Opus 5.6,high,1,found,High
+r08-B02,Claude Opus 5.6,high,2,found,High
+r08-B02,Claude Opus 5.6,high,3,found,High
+r08-B02,Claude Opus 5.6,medium,1,found,High
+r08-B02,Claude Opus 5.6,medium,2,found,High
+r08-B02,Claude Opus 5.6,medium,3,found,High
+r08-B02,Claude Opus 5.6,xhigh,1,found,High
+r08-B02,Claude Opus 5.6,xhigh,2,found,High
+r08-B02,Claude Opus 5.6,xhigh,3,found,High
+r08-B02,GPT-6.2 Sol,high,1,found,High
+r08-B02,GPT-6.2 Sol,high,2,found,High
+r08-B02,GPT-6.2 Sol,high,3,found,High
+r08-B02,GPT-6.2 Sol,medium,1,found,High
+r08-B02,GPT-6.2 Sol,medium,2,found,High
+r08-B02,GPT-6.2 Sol,medium,3,found,High
+r08-B02,GPT-6.2 Sol,xhigh,1,found,High
+r08-B02,GPT-6.2 Sol,xhigh,2,found,High
+r08-B02,GPT-6.2 Sol,xhigh,3,found,High
+r08-B02,GPT-6.3 Astra,high,1,partly,none
+r08-B02,GPT-6.3 Astra,high,2,found,High
+r08-B02,GPT-6.3 Astra,high,3,found,High
+r08-B02,GPT-6.3 Astra,medium,1,found,High
+r08-B02,GPT-6.3 Astra,medium,2,found,High
+r08-B02,GPT-6.3 Astra,medium,3,found,High
+r08-B02,GPT-6.3 Astra,xhigh,1,found,High
+r08-B02,GPT-6.3 Astra,xhigh,2,found,High
+r08-B02,GPT-6.3 Astra,xhigh,3,found,High
+r08-B02,Gemini 4 Neon,high,1,found,High
+r08-B02,Gemini 4 Neon,high,2,found,High
+r08-B02,Gemini 4 Neon,high,3,found,High
+r08-B02,Gemini 4 Neon,medium,1,found,High
+r08-B02,Gemini 4 Neon,medium,2,found,High
+r08-B02,Gemini 4 Neon,medium,3,no,none
+r08-B02,Gemini 4 Neon,xhigh,1,found,High
+r08-B02,Gemini 4 Neon,xhigh,2,found,High
+r08-B02,Gemini 4 Neon,xhigh,3,found,High
+r08-B03,Claude Opus 5.6,high,1,no,none
+r08-B03,Claude Opus 5.6,high,2,no,none
+r08-B03,Claude Opus 5.6,high,3,no,none
+r08-B03,Claude Opus 5.6,medium,1,no,none
+r08-B03,Claude Opus 5.6,medium,2,no,none
+r08-B03,Claude Opus 5.6,medium,3,no,none
+r08-B03,Claude Opus 5.6,xhigh,1,no,none
+r08-B03,Claude Opus 5.6,xhigh,2,no,none
+r08-B03,Claude Opus 5.6,xhigh,3,found,none
+r08-B03,GPT-6.2 Sol,high,1,no,none
+r08-B03,GPT-6.2 Sol,high,2,no,none
+r08-B03,GPT-6.2 Sol,high,3,no,none
+r08-B03,GPT-6.2 Sol,medium,1,no,none
+r08-B03,GPT-6.2 Sol,medium,2,no,none
+r08-B03,GPT-6.2 Sol,medium,3,no,none
+r08-B03,GPT-6.2 Sol,xhigh,1,no,none
+r08-B03,GPT-6.2 Sol,xhigh,2,no,none
+r08-B03,GPT-6.2 Sol,xhigh,3,no,none
+r08-B03,GPT-6.3 Astra,high,1,no,none
+r08-B03,GPT-6.3 Astra,high,2,no,none
+r08-B03,GPT-6.3 Astra,high,3,no,none
+r08-B03,GPT-6.3 Astra,medium,1,no,none
+r08-B03,GPT-6.3 Astra,medium,2,no,none
+r08-B03,GPT-6.3 Astra,medium,3,no,none
+r08-B03,GPT-6.3 Astra,xhigh,1,no,none
+r08-B03,GPT-6.3 Astra,xhigh,2,no,none
+r08-B03,GPT-6.3 Astra,xhigh,3,no,none
+r08-B03,Gemini 4 Neon,high,1,no,none
+r08-B03,Gemini 4 Neon,high,2,no,none
+r08-B03,Gemini 4 Neon,high,3,no,none
+r08-B03,Gemini 4 Neon,medium,1,no,none
+r08-B03,Gemini 4 Neon,medium,2,no,none
+r08-B03,Gemini 4 Neon,medium,3,no,none
+r08-B03,Gemini 4 Neon,xhigh,1,no,none
+r08-B03,Gemini 4 Neon,xhigh,2,found,Medium
+r08-B03,Gemini 4 Neon,xhigh,3,found,High
+r08-B04,Claude Opus 5.6,high,1,no,none
+r08-B04,Claude Opus 5.6,high,2,found,Low
+r08-B04,Claude Opus 5.6,high,3,no,none
+r08-B04,Claude Opus 5.6,medium,1,found,Low
+r08-B04,Claude Opus 5.6,medium,2,found,Low
+r08-B04,Claude Opus 5.6,medium,3,found,Low
+r08-B04,Claude Opus 5.6,xhigh,1,found,Low
+r08-B04,Claude Opus 5.6,xhigh,2,found,Low
+r08-B04,Claude Opus 5.6,xhigh,3,no,none
+r08-B04,GPT-6.2 Sol,high,1,found,Medium
+r08-B04,GPT-6.2 Sol,high,2,found,High
+r08-B04,GPT-6.2 Sol,high,3,found,Medium
+r08-B04,GPT-6.2 Sol,medium,1,found,High
+r08-B04,GPT-6.2 Sol,medium,2,found,High
+r08-B04,GPT-6.2 Sol,medium,3,found,Medium
+r08-B04,GPT-6.2 Sol,xhigh,1,found,Medium
+r08-B04,GPT-6.2 Sol,xhigh,2,found,Medium
+r08-B04,GPT-6.2 Sol,xhigh,3,found,Medium
+r08-B04,GPT-6.3 Astra,high,1,found,High
+r08-B04,GPT-6.3 Astra,high,2,found,High
+r08-B04,GPT-6.3 Astra,high,3,found,Medium
+r08-B04,GPT-6.3 Astra,medium,1,found,Medium
+r08-B04,GPT-6.3 Astra,medium,2,found,Medium
+r08-B04,GPT-6.3 Astra,medium,3,found,High
+r08-B04,GPT-6.3 Astra,xhigh,1,found,High
+r08-B04,GPT-6.3 Astra,xhigh,2,found,High
+r08-B04,GPT-6.3 Astra,xhigh,3,found,High
+r08-B04,Gemini 4 Neon,high,1,no,none
+r08-B04,Gemini 4 Neon,high,2,no,none
+r08-B04,Gemini 4 Neon,high,3,found,Medium
+r08-B04,Gemini 4 Neon,medium,1,no,none
+r08-B04,Gemini 4 Neon,medium,2,found,Medium
+r08-B04,Gemini 4 Neon,medium,3,no,none
+r08-B04,Gemini 4 Neon,xhigh,1,no,none
+r08-B04,Gemini 4 Neon,xhigh,2,no,none
+r08-B04,Gemini 4 Neon,xhigh,3,found,Medium
+r08-B05,Claude Opus 5.6,high,1,partly,Medium
+r08-B05,Claude Opus 5.6,high,2,partly,Medium
+r08-B05,Claude Opus 5.6,high,3,partly,Medium
+r08-B05,Claude Opus 5.6,medium,1,partly,High
+r08-B05,Claude Opus 5.6,medium,2,no,none
+r08-B05,Claude Opus 5.6,medium,3,partly,Medium
+r08-B05,Claude Opus 5.6,xhigh,1,partly,Medium
+r08-B05,Claude Opus 5.6,xhigh,2,no,none
+r08-B05,Claude Opus 5.6,xhigh,3,partly,Low
+r08-B05,GPT-6.2 Sol,high,1,no,none
+r08-B05,GPT-6.2 Sol,high,2,no,none
+r08-B05,GPT-6.2 Sol,high,3,no,none
+r08-B05,GPT-6.2 Sol,medium,1,no,none
+r08-B05,GPT-6.2 Sol,medium,2,no,none
+r08-B05,GPT-6.2 Sol,medium,3,no,none
+r08-B05,GPT-6.2 Sol,xhigh,1,no,none
+r08-B05,GPT-6.2 Sol,xhigh,2,no,none
+r08-B05,GPT-6.2 Sol,xhigh,3,no,none
+r08-B05,GPT-6.3 Astra,high,1,no,none
+r08-B05,GPT-6.3 Astra,high,2,no,none
+r08-B05,GPT-6.3 Astra,high,3,no,none
+r08-B05,GPT-6.3 Astra,medium,1,no,none
+r08-B05,GPT-6.3 Astra,medium,2,no,none
+r08-B05,GPT-6.3 Astra,medium,3,no,none
+r08-B05,GPT-6.3 Astra,xhigh,1,partly,Low
+r08-B05,GPT-6.3 Astra,xhigh,2,no,none
+r08-B05,GPT-6.3 Astra,xhigh,3,no,none
+r08-B05,Gemini 4 Neon,high,1,no,none
+r08-B05,Gemini 4 Neon,high,2,no,none
+r08-B05,Gemini 4 Neon,high,3,no,none
+r08-B05,Gemini 4 Neon,medium,1,no,none
+r08-B05,Gemini 4 Neon,medium,2,no,none
+r08-B05,Gemini 4 Neon,medium,3,no,none
+r08-B05,Gemini 4 Neon,xhigh,1,no,none
+r08-B05,Gemini 4 Neon,xhigh,2,no,none
+r08-B05,Gemini 4 Neon,xhigh,3,no,none
+r08-B06,Claude Opus 5.6,high,1,found,High
+r08-B06,Claude Opus 5.6,high,2,no,none
+r08-B06,Claude Opus 5.6,high,3,found,High
+r08-B06,Claude Opus 5.6,medium,1,found,Low
+r08-B06,Claude Opus 5.6,medium,2,found,Medium
+r08-B06,Claude Opus 5.6,medium,3,found,Medium
+r08-B06,Claude Opus 5.6,xhigh,1,found,High
+r08-B06,Claude Opus 5.6,xhigh,2,found,Medium
+r08-B06,Claude Opus 5.6,xhigh,3,no,none
+r08-B06,GPT-6.2 Sol,high,1,no,none
+r08-B06,GPT-6.2 Sol,high,2,partly,High
+r08-B06,GPT-6.2 Sol,high,3,partly,Medium
+r08-B06,GPT-6.2 Sol,medium,1,partly,High
+r08-B06,GPT-6.2 Sol,medium,2,partly,High
+r08-B06,GPT-6.2 Sol,medium,3,partly,Medium
+r08-B06,GPT-6.2 Sol,xhigh,1,partly,Medium
+r08-B06,GPT-6.2 Sol,xhigh,2,partly,Medium
+r08-B06,GPT-6.2 Sol,xhigh,3,partly,Medium
+r08-B06,GPT-6.3 Astra,high,1,partly,High
+r08-B06,GPT-6.3 Astra,high,2,partly,High
+r08-B06,GPT-6.3 Astra,high,3,partly,Medium
+r08-B06,GPT-6.3 Astra,medium,1,partly,Medium
+r08-B06,GPT-6.3 Astra,medium,2,partly,Medium
+r08-B06,GPT-6.3 Astra,medium,3,partly,High
+r08-B06,GPT-6.3 Astra,xhigh,1,partly,High
+r08-B06,GPT-6.3 Astra,xhigh,2,partly,High
+r08-B06,GPT-6.3 Astra,xhigh,3,partly,High
+r08-B06,Gemini 4 Neon,high,1,no,none
+r08-B06,Gemini 4 Neon,high,2,found,Medium
+r08-B06,Gemini 4 Neon,high,3,no,none
+r08-B06,Gemini 4 Neon,medium,1,no,none
+r08-B06,Gemini 4 Neon,medium,2,no,none
+r08-B06,Gemini 4 Neon,medium,3,no,none
+r08-B06,Gemini 4 Neon,xhigh,1,found,Low
+r08-B06,Gemini 4 Neon,xhigh,2,no,none
+r08-B06,Gemini 4 Neon,xhigh,3,found,Medium
+r09-B01,Claude Opus 5.6,high,1,found,High
+r09-B01,Claude Opus 5.6,high,2,found,High
+r09-B01,Claude Opus 5.6,high,3,found,High
+r09-B01,Claude Opus 5.6,medium,1,found,High
+r09-B01,Claude Opus 5.6,medium,2,found,High
+r09-B01,Claude Opus 5.6,medium,3,found,High
+r09-B01,Claude Opus 5.6,xhigh,1,found,High
+r09-B01,Claude Opus 5.6,xhigh,2,found,High
+r09-B01,Claude Opus 5.6,xhigh,3,found,High
+r09-B01,GPT-6.2 Sol,high,1,found,Medium
+r09-B01,GPT-6.2 Sol,high,2,found,Medium
+r09-B01,GPT-6.2 Sol,high,3,found,Medium
+r09-B01,GPT-6.2 Sol,medium,1,found,Medium
+r09-B01,GPT-6.2 Sol,medium,2,found,Medium
+r09-B01,GPT-6.2 Sol,medium,3,found,Medium
+r09-B01,GPT-6.2 Sol,xhigh,1,found,Medium
+r09-B01,GPT-6.2 Sol,xhigh,2,found,Medium
+r09-B01,GPT-6.2 Sol,xhigh,3,found,Medium
+r09-B01,GPT-6.3 Astra,high,1,found,High
+r09-B01,GPT-6.3 Astra,high,2,found,High
+r09-B01,GPT-6.3 Astra,high,3,found,High
+r09-B01,GPT-6.3 Astra,medium,1,found,High
+r09-B01,GPT-6.3 Astra,medium,2,found,High
+r09-B01,GPT-6.3 Astra,medium,3,found,High
+r09-B01,GPT-6.3 Astra,xhigh,1,found,High
+r09-B01,GPT-6.3 Astra,xhigh,2,found,High
+r09-B01,GPT-6.3 Astra,xhigh,3,found,High
+r09-B01,Gemini 4 Neon,high,1,found,High
+r09-B01,Gemini 4 Neon,high,2,found,High
+r09-B01,Gemini 4 Neon,high,3,found,High
+r09-B01,Gemini 4 Neon,medium,1,found,High
+r09-B01,Gemini 4 Neon,medium,2,found,High
+r09-B01,Gemini 4 Neon,medium,3,found,High
+r09-B01,Gemini 4 Neon,xhigh,1,found,High
+r09-B01,Gemini 4 Neon,xhigh,2,found,High
+r09-B01,Gemini 4 Neon,xhigh,3,found,High
+r09-B02,Claude Opus 5.6,high,1,found,Medium
+r09-B02,Claude Opus 5.6,high,2,found,Medium
+r09-B02,Claude Opus 5.6,high,3,found,Medium
+r09-B02,Claude Opus 5.6,medium,1,found,Medium
+r09-B02,Claude Opus 5.6,medium,2,found,Medium
+r09-B02,Claude Opus 5.6,medium,3,found,Medium
+r09-B02,Claude Opus 5.6,xhigh,1,found,Medium
+r09-B02,Claude Opus 5.6,xhigh,2,found,Medium
+r09-B02,Claude Opus 5.6,xhigh,3,found,Medium
+r09-B02,GPT-6.2 Sol,high,1,no,none
+r09-B02,GPT-6.2 Sol,high,2,found,Low
+r09-B02,GPT-6.2 Sol,high,3,no,none
+r09-B02,GPT-6.2 Sol,medium,1,no,none
+r09-B02,GPT-6.2 Sol,medium,2,no,none
+r09-B02,GPT-6.2 Sol,medium,3,partly,Medium
+r09-B02,GPT-6.2 Sol,xhigh,1,found,Low
+r09-B02,GPT-6.2 Sol,xhigh,2,no,none
+r09-B02,GPT-6.2 Sol,xhigh,3,no,none
+r09-B02,GPT-6.3 Astra,high,1,found,Medium
+r09-B02,GPT-6.3 Astra,high,2,found,Medium
+r09-B02,GPT-6.3 Astra,high,3,found,Medium
+r09-B02,GPT-6.3 Astra,medium,1,found,Medium
+r09-B02,GPT-6.3 Astra,medium,2,found,Medium
+r09-B02,GPT-6.3 Astra,medium,3,found,Medium
+r09-B02,GPT-6.3 Astra,xhigh,1,found,Medium
+r09-B02,GPT-6.3 Astra,xhigh,2,found,Medium
+r09-B02,GPT-6.3 Astra,xhigh,3,found,Medium
+r09-B02,Gemini 4 Neon,high,1,found,Medium
+r09-B02,Gemini 4 Neon,high,2,found,Medium
+r09-B02,Gemini 4 Neon,high,3,found,Medium
+r09-B02,Gemini 4 Neon,medium,1,found,Medium
+r09-B02,Gemini 4 Neon,medium,2,found,Medium
+r09-B02,Gemini 4 Neon,medium,3,found,Medium
+r09-B02,Gemini 4 Neon,xhigh,1,found,Medium
+r09-B02,Gemini 4 Neon,xhigh,2,found,Medium
+r09-B02,Gemini 4 Neon,xhigh,3,found,Medium
+r09-B03,Claude Opus 5.6,high,1,found,none
+r09-B03,Claude Opus 5.6,high,2,found,none
+r09-B03,Claude Opus 5.6,high,3,found,Medium
+r09-B03,Claude Opus 5.6,medium,1,partly,none
+r09-B03,Claude Opus 5.6,medium,2,found,none
+r09-B03,Claude Opus 5.6,medium,3,found,none
+r09-B03,Claude Opus 5.6,xhigh,1,no,none
+r09-B03,Claude Opus 5.6,xhigh,2,no,none
+r09-B03,Claude Opus 5.6,xhigh,3,found,Medium
+r09-B03,GPT-6.2 Sol,high,1,no,none
+r09-B03,GPT-6.2 Sol,high,2,no,none
+r09-B03,GPT-6.2 Sol,high,3,no,none
+r09-B03,GPT-6.2 Sol,medium,1,no,none
+r09-B03,GPT-6.2 Sol,medium,2,no,none
+r09-B03,GPT-6.2 Sol,medium,3,no,none
+r09-B03,GPT-6.2 Sol,xhigh,1,no,none
+r09-B03,GPT-6.2 Sol,xhigh,2,no,none
+r09-B03,GPT-6.2 Sol,xhigh,3,no,none
+r09-B03,GPT-6.3 Astra,high,1,no,none
+r09-B03,GPT-6.3 Astra,high,2,no,none
+r09-B03,GPT-6.3 Astra,high,3,no,none
+r09-B03,GPT-6.3 Astra,medium,1,no,none
+r09-B03,GPT-6.3 Astra,medium,2,no,none
+r09-B03,GPT-6.3 Astra,medium,3,no,none
+r09-B03,GPT-6.3 Astra,xhigh,1,no,none
+r09-B03,GPT-6.3 Astra,xhigh,2,no,none
+r09-B03,GPT-6.3 Astra,xhigh,3,no,none
+r09-B03,Gemini 4 Neon,high,1,found,High
+r09-B03,Gemini 4 Neon,high,2,found,High
+r09-B03,Gemini 4 Neon,high,3,found,High
+r09-B03,Gemini 4 Neon,medium,1,found,High
+r09-B03,Gemini 4 Neon,medium,2,found,High
+r09-B03,Gemini 4 Neon,medium,3,no,none
+r09-B03,Gemini 4 Neon,xhigh,1,found,High
+r09-B03,Gemini 4 Neon,xhigh,2,found,High
+r09-B03,Gemini 4 Neon,xhigh,3,found,High
+r09-B04,Claude Opus 5.6,high,1,no,none
+r09-B04,Claude Opus 5.6,high,2,partly,Medium
+r09-B04,Claude Opus 5.6,high,3,found,Low
+r09-B04,Claude Opus 5.6,medium,1,found,Medium
+r09-B04,Claude Opus 5.6,medium,2,no,none
+r09-B04,Claude Opus 5.6,medium,3,no,none
+r09-B04,Claude Opus 5.6,xhigh,1,found,Medium
+r09-B04,Claude Opus 5.6,xhigh,2,found,Medium
+r09-B04,Claude Opus 5.6,xhigh,3,partly,Low
+r09-B04,GPT-6.2 Sol,high,1,found,High
+r09-B04,GPT-6.2 Sol,high,2,found,High
+r09-B04,GPT-6.2 Sol,high,3,found,High
+r09-B04,GPT-6.2 Sol,medium,1,found,High
+r09-B04,GPT-6.2 Sol,medium,2,found,High
+r09-B04,GPT-6.2 Sol,medium,3,found,High
+r09-B04,GPT-6.2 Sol,xhigh,1,found,High
+r09-B04,GPT-6.2 Sol,xhigh,2,found,High
+r09-B04,GPT-6.2 Sol,xhigh,3,found,Medium
+r09-B04,GPT-6.3 Astra,high,1,found,High
+r09-B04,GPT-6.3 Astra,high,2,found,High
+r09-B04,GPT-6.3 Astra,high,3,found,High
+r09-B04,GPT-6.3 Astra,medium,1,found,High
+r09-B04,GPT-6.3 Astra,medium,2,found,High
+r09-B04,GPT-6.3 Astra,medium,3,found,High
+r09-B04,GPT-6.3 Astra,xhigh,1,found,High
+r09-B04,GPT-6.3 Astra,xhigh,2,found,High
+r09-B04,GPT-6.3 Astra,xhigh,3,found,High
+r09-B04,Gemini 4 Neon,high,1,no,none
+r09-B04,Gemini 4 Neon,high,2,no,none
+r09-B04,Gemini 4 Neon,high,3,no,none
+r09-B04,Gemini 4 Neon,medium,1,no,none
+r09-B04,Gemini 4 Neon,medium,2,no,none
+r09-B04,Gemini 4 Neon,medium,3,no,none
+r09-B04,Gemini 4 Neon,xhigh,1,no,none
+r09-B04,Gemini 4 Neon,xhigh,2,found,Medium
+r09-B04,Gemini 4 Neon,xhigh,3,no,none
+r09-B05,Claude Opus 5.6,high,1,found,Medium
+r09-B05,Claude Opus 5.6,high,2,found,Medium
+r09-B05,Claude Opus 5.6,high,3,found,High
+r09-B05,Claude Opus 5.6,medium,1,found,Medium
+r09-B05,Claude Opus 5.6,medium,2,found,High
+r09-B05,Claude Opus 5.6,medium,3,found,Medium
+r09-B05,Claude Opus 5.6,xhigh,1,found,Medium
+r09-B05,Claude Opus 5.6,xhigh,2,found,Medium
+r09-B05,Claude Opus 5.6,xhigh,3,found,Medium
+r09-B05,GPT-6.2 Sol,high,1,no,none
+r09-B05,GPT-6.2 Sol,high,2,found,Medium
+r09-B05,GPT-6.2 Sol,high,3,no,none
+r09-B05,GPT-6.2 Sol,medium,1,found,Medium
+r09-B05,GPT-6.2 Sol,medium,2,no,none
+r09-B05,GPT-6.2 Sol,medium,3,no,none
+r09-B05,GPT-6.2 Sol,xhigh,1,found,Medium
+r09-B05,GPT-6.2 Sol,xhigh,2,found,Medium
+r09-B05,GPT-6.2 Sol,xhigh,3,no,none
+r09-B05,GPT-6.3 Astra,high,1,found,Medium
+r09-B05,GPT-6.3 Astra,high,2,found,Medium
+r09-B05,GPT-6.3 Astra,high,3,found,Medium
+r09-B05,GPT-6.3 Astra,medium,1,found,Medium
+r09-B05,GPT-6.3 Astra,medium,2,found,Medium
+r09-B05,GPT-6.3 Astra,medium,3,found,High
+r09-B05,GPT-6.3 Astra,xhigh,1,found,Medium
+r09-B05,GPT-6.3 Astra,xhigh,2,found,High
+r09-B05,GPT-6.3 Astra,xhigh,3,found,High
+r09-B05,Gemini 4 Neon,high,1,no,none
+r09-B05,Gemini 4 Neon,high,2,no,none
+r09-B05,Gemini 4 Neon,high,3,no,none
+r09-B05,Gemini 4 Neon,medium,1,no,none
+r09-B05,Gemini 4 Neon,medium,2,no,none
+r09-B05,Gemini 4 Neon,medium,3,no,none
+r09-B05,Gemini 4 Neon,xhigh,1,no,none
+r09-B05,Gemini 4 Neon,xhigh,2,no,none
+r09-B05,Gemini 4 Neon,xhigh,3,no,none
+r09-B06,Claude Opus 5.6,high,1,found,Medium
+r09-B06,Claude Opus 5.6,high,2,no,none
+r09-B06,Claude Opus 5.6,high,3,found,Medium
+r09-B06,Claude Opus 5.6,medium,1,found,Medium
+r09-B06,Claude Opus 5.6,medium,2,found,Medium
+r09-B06,Claude Opus 5.6,medium,3,no,none
+r09-B06,Claude Opus 5.6,xhigh,1,found,Medium
+r09-B06,Claude Opus 5.6,xhigh,2,found,Medium
+r09-B06,Claude Opus 5.6,xhigh,3,found,Medium
+r09-B06,GPT-6.2 Sol,high,1,found,Medium
+r09-B06,GPT-6.2 Sol,high,2,found,Medium
+r09-B06,GPT-6.2 Sol,high,3,found,Medium
+r09-B06,GPT-6.2 Sol,medium,1,found,Medium
+r09-B06,GPT-6.2 Sol,medium,2,found,Medium
+r09-B06,GPT-6.2 Sol,medium,3,no,none
+r09-B06,GPT-6.2 Sol,xhigh,1,found,Medium
+r09-B06,GPT-6.2 Sol,xhigh,2,no,none
+r09-B06,GPT-6.2 Sol,xhigh,3,no,none
+r09-B06,GPT-6.3 Astra,high,1,found,Medium
+r09-B06,GPT-6.3 Astra,high,2,found,Medium
+r09-B06,GPT-6.3 Astra,high,3,found,Medium
+r09-B06,GPT-6.3 Astra,medium,1,found,Medium
+r09-B06,GPT-6.3 Astra,medium,2,found,Medium
+r09-B06,GPT-6.3 Astra,medium,3,found,Medium
+r09-B06,GPT-6.3 Astra,xhigh,1,found,Medium
+r09-B06,GPT-6.3 Astra,xhigh,2,found,Medium
+r09-B06,GPT-6.3 Astra,xhigh,3,found,Medium
+r09-B06,Gemini 4 Neon,high,1,found,High
+r09-B06,Gemini 4 Neon,high,2,found,High
+r09-B06,Gemini 4 Neon,high,3,found,Medium
+r09-B06,Gemini 4 Neon,medium,1,found,Medium
+r09-B06,Gemini 4 Neon,medium,2,no,none
+r09-B06,Gemini 4 Neon,medium,3,found,Medium
+r09-B06,Gemini 4 Neon,xhigh,1,found,Medium
+r09-B06,Gemini 4 Neon,xhigh,2,found,Medium
+r09-B06,Gemini 4 Neon,xhigh,3,found,Medium
+r09-B07,Claude Opus 5.6,high,1,no,none
+r09-B07,Claude Opus 5.6,high,2,no,none
+r09-B07,Claude Opus 5.6,high,3,no,none
+r09-B07,Claude Opus 5.6,medium,1,no,none
+r09-B07,Claude Opus 5.6,medium,2,no,none
+r09-B07,Claude Opus 5.6,medium,3,no,none
+r09-B07,Claude Opus 5.6,xhigh,1,no,none
+r09-B07,Claude Opus 5.6,xhigh,2,no,none
+r09-B07,Claude Opus 5.6,xhigh,3,no,none
+r09-B07,GPT-6.2 Sol,high,1,no,none
+r09-B07,GPT-6.2 Sol,high,2,no,none
+r09-B07,GPT-6.2 Sol,high,3,no,none
+r09-B07,GPT-6.2 Sol,medium,1,no,none
+r09-B07,GPT-6.2 Sol,medium,2,no,none
+r09-B07,GPT-6.2 Sol,medium,3,no,none
+r09-B07,GPT-6.2 Sol,xhigh,1,no,none
+r09-B07,GPT-6.2 Sol,xhigh,2,no,none
+r09-B07,GPT-6.2 Sol,xhigh,3,no,none
+r09-B07,GPT-6.3 Astra,high,1,found,Medium
+r09-B07,GPT-6.3 Astra,high,2,no,none
+r09-B07,GPT-6.3 Astra,high,3,found,Medium
+r09-B07,GPT-6.3 Astra,medium,1,no,none
+r09-B07,GPT-6.3 Astra,medium,2,no,none
+r09-B07,GPT-6.3 Astra,medium,3,no,none
+r09-B07,GPT-6.3 Astra,xhigh,1,found,High
+r09-B07,GPT-6.3 Astra,xhigh,2,no,none
+r09-B07,GPT-6.3 Astra,xhigh,3,found,Medium
+r09-B07,Gemini 4 Neon,high,1,found,Medium
+r09-B07,Gemini 4 Neon,high,2,no,none
+r09-B07,Gemini 4 Neon,high,3,found,Medium
+r09-B07,Gemini 4 Neon,medium,1,no,none
+r09-B07,Gemini 4 Neon,medium,2,no,none
+r09-B07,Gemini 4 Neon,medium,3,no,none
+r09-B07,Gemini 4 Neon,xhigh,1,found,Medium
+r09-B07,Gemini 4 Neon,xhigh,2,found,High
+r09-B07,Gemini 4 Neon,xhigh,3,found,Medium
+r09-B08,Claude Opus 5.6,high,1,no,none
+r09-B08,Claude Opus 5.6,high,2,found,Low
+r09-B08,Claude Opus 5.6,high,3,no,none
+r09-B08,Claude Opus 5.6,medium,1,found,Low
+r09-B08,Claude Opus 5.6,medium,2,found,Low
+r09-B08,Claude Opus 5.6,medium,3,found,Medium
+r09-B08,Claude Opus 5.6,xhigh,1,found,Medium
+r09-B08,Claude Opus 5.6,xhigh,2,no,none
+r09-B08,Claude Opus 5.6,xhigh,3,found,Medium
+r09-B08,GPT-6.2 Sol,high,1,no,none
+r09-B08,GPT-6.2 Sol,high,2,no,none
+r09-B08,GPT-6.2 Sol,high,3,no,none
+r09-B08,GPT-6.2 Sol,medium,1,no,none
+r09-B08,GPT-6.2 Sol,medium,2,no,none
+r09-B08,GPT-6.2 Sol,medium,3,no,none
+r09-B08,GPT-6.2 Sol,xhigh,1,no,none
+r09-B08,GPT-6.2 Sol,xhigh,2,no,none
+r09-B08,GPT-6.2 Sol,xhigh,3,no,none
+r09-B08,GPT-6.3 Astra,high,1,no,none
+r09-B08,GPT-6.3 Astra,high,2,no,none
+r09-B08,GPT-6.3 Astra,high,3,no,none
+r09-B08,GPT-6.3 Astra,medium,1,no,none
+r09-B08,GPT-6.3 Astra,medium,2,no,none
+r09-B08,GPT-6.3 Astra,medium,3,no,none
+r09-B08,GPT-6.3 Astra,xhigh,1,no,none
+r09-B08,GPT-6.3 Astra,xhigh,2,no,none
+r09-B08,GPT-6.3 Astra,xhigh,3,no,none
+r09-B08,Gemini 4 Neon,high,1,no,none
+r09-B08,Gemini 4 Neon,high,2,no,none
+r09-B08,Gemini 4 Neon,high,3,no,none
+r09-B08,Gemini 4 Neon,medium,1,no,none
+r09-B08,Gemini 4 Neon,medium,2,no,none
+r09-B08,Gemini 4 Neon,medium,3,no,none
+r09-B08,Gemini 4 Neon,xhigh,1,found,Low
+r09-B08,Gemini 4 Neon,xhigh,2,no,none
+r09-B08,Gemini 4 Neon,xhigh,3,no,none
