@@ -67,6 +67,24 @@ Bugs left per build, by Opus's severities:
 
 Every run: [runs.csv](runs.csv). Every run's points from each judge: [scores.csv](scores.csv).
 
+## How the judges differ
+
+Opus put Opus xhigh first (84.2) and Astra put Astra high first (80.9). Neon put Opus xhigh first (81.5), not its own model. No judge was told which model made what. The scores above are the average of the three.
+
+![Builds: each judge's scores](judges.png)
+
+| Opus judges | Astra judges | Neon judges |
+|---|---|---|
+| ![Builds, Opus as judge](judge-opus.png) | ![Builds, Astra as judge](judge-astra.png) | ![Builds, Neon as judge](judge-neon.png) |
+
+## More charts
+
+| Subscription cost | List price | Time |
+|---|---|---|
+| ![Builds: score vs. subscription cost](score-vs-subscription-cost.png) | ![Builds: score vs. list price](score-vs-list-price.png) | ![Builds: score vs. time](score-vs-time.png) |
+
+![Builds: where the points come from](points.png)
+
 ## Findings
 
 1. **The top is too close to call.** Four settings from three models lie within 2.4 points.

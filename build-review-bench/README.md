@@ -32,6 +32,6 @@ python build-review-bench/analyze.py
 ## Caveats for both experiments
 
 - **Ten tasks of each kind, all mine.** A gap under about 5 points can be chance.
-- **The judges also competed.** Opus and Astra each put their own model first, in builds and in reviews. Neon put Opus first in builds and Astra first in reviews. Sol had no judge of its own.
+- **The judges also competed.** Opus and Astra each put their own model first, in builds and in reviews. Neon put Opus first in builds and Astra first in reviews. Sol had no judge of its own. Every judge's scores and charts: [builds](01-ten-builds/README.md#how-the-judges-differ), [reviews](02-ten-code-reviews/README.md#how-the-judges-differ).
 - **A bug nobody found isn't counted.** Many known bugs came from earlier reviews by Sol, Astra and Neon, which may favor them in reviews.
 - **It's a different test from [Bug Hunt Bench](https://github.com/phuryn/bug-hunt-bench)**, which counts planted bugs that were fixed. There, Opus 5.6 xhigh did better than high.

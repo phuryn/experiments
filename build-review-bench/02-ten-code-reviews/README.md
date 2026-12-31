@@ -70,6 +70,24 @@ Share of the 45 serious bugs found, by Opus's severities:
 
 [analyze.py](../analyze.py) prints every pair, under each judge's severities. Every run: [runs.csv](runs.csv). Every run's points from each judge: [scores.csv](scores.csv). Which report named which bug: [bugs-found.csv](bugs-found.csv), severities in [bugs.csv](bugs.csv).
 
+## How the judges differ
+
+Opus put Opus xhigh first (77.5) and Astra put Astra xhigh first (77.8). Neon put Astra xhigh first (75.6), not its own model. No judge was told which model made what. The scores above are the average of the three.
+
+![Reviews: each judge's scores](judges.png)
+
+| Opus judges | Astra judges | Neon judges |
+|---|---|---|
+| ![Reviews, Opus as judge](judge-opus.png) | ![Reviews, Astra as judge](judge-astra.png) | ![Reviews, Neon as judge](judge-neon.png) |
+
+## More charts
+
+| Subscription cost | List price | Time |
+|---|---|---|
+| ![Reviews: score vs. subscription cost](score-vs-subscription-cost.png) | ![Reviews: score vs. list price](score-vs-list-price.png) | ![Reviews: score vs. time](score-vs-time.png) |
+
+![Reviews: where the points come from](points.png)
+
 ## Findings
 
 1. **Astra plus Opus found the most: 80%.** With Astra's or Neon's severities the same pair finds 78 to 79%.
